@@ -10,7 +10,7 @@ auto-detected, and can be overridden with the environment variables below.
 Environment variables:
   CXX                 C++ compiler to pass to cmake (default: /usr/bin/g++
                       on Linux if present, else the system c++).
-  SSHASH_THREADS      threads for index construction (default: all cores).
+  SSHASH_THREADS      threads for index construction (default: 32).
   SSHASH_BUILD_RAM_GB RAM budget in GB for index construction (default: 16).
   SSHASH_NO_HUGEPAGES set to disable --hugepages on Linux benchmarks.
 """
@@ -69,7 +69,7 @@ def cxx_compiler():
 
 
 def num_threads():
-    return int(os.environ.get("SSHASH_THREADS", os.cpu_count() or 1))
+    return int(os.environ.get("SSHASH_THREADS", 32))
 
 
 def build_ram_gb():
