@@ -45,11 +45,11 @@ KS = [31, 63]
 
 # The paper's palette (mildyellow/mildblue of the TikZ figures):
 # one-at-a-time = light yellow, batched = light blue.
-COLOR_SERIAL = "#FFF9DB"   # mildyellow
-COLOR_BATCHED = "#E3F0FC"  # mildblue
+COLOR_SERIAL = "#EEE1AB"   # mildyellow, deepened
+COLOR_BATCHED = "#B9D4EE"  # mildblue, deepened
 EDGE_SERIAL = "#DEC97C"    # mildyellowborder
 EDGE_BATCHED = "#90B8E0"   # mildblueborder
-COLOR_SINGLE = "#E3F0FC"   # single-series panels (space, build RAM)
+COLOR_SINGLE = "#B9D4EE"   # single-series panels (space, build RAM)
 EDGE_SINGLE = "#90B8E0"
 EDGES = {COLOR_SERIAL: EDGE_SERIAL, COLOR_BATCHED: EDGE_BATCHED}
 
