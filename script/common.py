@@ -109,12 +109,13 @@ def run_cmd(cmd, cwd=None, append_to=None):
 
 
 def build_project(max_k63: bool):
-    """Run cmake + make in the current directory (a build directory of
-    this repository) with max_k63 = True/False."""
+    """Run cmake + make in the current directory (the build directory,
+    which can be anywhere) with max_k63 = True/False."""
+    repo_dir = Path(__file__).resolve().parent.parent
     flag = "On" if max_k63 else "Off"
     print(f"\n=== Building SSHASH (MAX_KMER_LENGTH_63={flag}) ===\n")
     run_cmd([
-        "cmake", "..",
+        "cmake", str(repo_dir),
         "-DCMAKE_BUILD_TYPE=Release",
         f"-DCMAKE_CXX_COMPILER={cxx_compiler()}",
         "-DSSHASH_USE_ARCH_NATIVE=On",

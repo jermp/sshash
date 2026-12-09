@@ -10,13 +10,13 @@ from pathlib import Path
 import common
 
 if len(sys.argv) < 4:
-    print("Usage: python3 build.py <log_label> <input_datasets_dir> <output_index_dir>")
+    print("Usage: python3 build.py <log_label> <input_datasets_dir> <output_index_dir> [tmp_dir]")
     sys.exit(1)
 
 log_label = sys.argv[1]
 datasets_dir = Path(sys.argv[2]).resolve()
 index_dir = Path(sys.argv[3]).resolve()
-tmp_dir = datasets_dir / "tmp_dir"
+tmp_dir = Path(sys.argv[4]).resolve() if len(sys.argv) > 4 else datasets_dir / "tmp_dir"
 results_dir = Path(f"results-{log_label}")
 threads = common.num_threads()
 g = common.build_ram_gb()
