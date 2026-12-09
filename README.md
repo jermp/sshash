@@ -291,6 +291,29 @@ Benchmarks
 
 The directory [`benchmarks`](/benchmarks) includes some performance benchmarks.
 
+The full experimental pipeline --- index construction, random lookups with both the one-at-a-time and the batched engine, and streaming queries with both engines, for k=31 and k=63 --- is run by the script `script/run_experiments.sh`.
+The script must be run **from within the directory where the code has been built**:
+
+    mkdir build && cd build
+    cmake .. && make -j
+    bash ../script/run_experiments.sh <log_label> <datasets_dir> <index_dir> <queries_dir> [tmp_dir]
+
+where
+
+- `<log_label>` labels the results directory (`results-<log_label>`, created in the build directory);
+- `<datasets_dir>` contains the input files `<dataset>.k{31,63}.eulertigs.fa.gz`;
+- `<index_dir>` is where the `.sshash` indexes are written (and then read by the benchmarks);
+- `<queries_dir>` contains the query files `<dataset>-queries.mixed.fastq.gz`;
+- `[tmp_dir]` (optional) is the temporary directory used by index construction (default: `<datasets_dir>/tmp_dir`).
+
+The script re-configures and re-builds in the current directory as needed to switch between the k=31 and the k=63 executable.
+It works on Linux/x86_64 and macOS/arm64 (Apple silicon); the environment variables `CXX`, `SSHASH_THREADS`, `SSHASH_BUILD_RAM_GB`, and `SSHASH_NO_HUGEPAGES` (see `script/common.py`) override the compiler, the construction threads and RAM budget, and the use of huge pages.
+The individual stages can also be run separately with `script/build.py`, `script/bench.py`, and `script/streaming_queries.py`, from the same directory.
+
+To measure the machine parameters of the cost model (memory latency, maximum overlapped cache-line fills, cache-line size, sequential bandwidth), use
+
+    ./sshash machine --mib 2048 --hugepages
+
 References
 ----------
 
