@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 
-import os
+"""Build the SSHash indexes for all benchmark datasets, k=31 and k=63.
+Run from a cmake build directory of this repository."""
+
 import subprocess
 import sys
 from pathlib import Path
+
+import common
 
 if len(sys.argv) < 4:
     print("Usage: python3 build.py <log_label> <input_datasets_dir> <output_index_dir>")
@@ -14,46 +18,11 @@ datasets_dir = Path(sys.argv[2]).resolve()
 index_dir = Path(sys.argv[3]).resolve()
 tmp_dir = datasets_dir / "tmp_dir"
 results_dir = Path(f"results-{log_label}")
-threads = 64
-g = 16
-
-datasets = [
-    "cod", "kestrel", "human", "ncbi-virus", "se", "hprc"
-]
-
-m_values_k31 = {
-    "cod": 20, "kestrel": 20, "human": 21, "ncbi-virus": 19, "se": 21, "hprc": 21
-}
-
-m_values_k63 = {
-    "cod": 24, "kestrel": 24, "human": 25, "ncbi-virus": 23, "se": 31, "hprc": 31
-}
-
-# --- Utilities ---
-def run_cmd(cmd, cwd=None, append_to=None):
-    print(f"[RUN] {' '.join(cmd)}")
-    if append_to:
-        with open(append_to, "a") as f:
-            subprocess.run(cmd, cwd=cwd, stdout=f, stderr=f, check=True)
-    else:
-        subprocess.run(cmd, cwd=cwd, check=True)
+threads = common.num_threads()
+g = common.build_ram_gb()
 
 
-def build_project(max_k63: bool):
-    flag = "On" if max_k63 else "Off"
-    print(f"\n=== Building SSHASH (MAX_KMER_LENGTH_63={flag}) ===\n")
-    run_cmd([
-        "cmake", "..",
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DCMAKE_CXX_COMPILER=/usr/bin/g++",
-        "-DSSHASH_USE_ARCH_NATIVE=On",
-        "-DSSHASH_USE_SANITIZERS=Off",
-        f"-DSSHASH_USE_MAX_KMER_LENGTH_63={flag}"
-    ])
-    run_cmd(["make", "-j"])
-
-
-def build_sshash(k, m_values):
+def build_sshash(k):
     out_dir = results_dir / f"k{k}"
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -61,8 +30,8 @@ def build_sshash(k, m_values):
     json_file = out_dir / "build.json"
     time_file = out_dir / "build.time.log"
 
-    for dataset in datasets:
-        m_val = m_values[dataset]
+    for dataset in common.datasets:
+        m_val = common.m_values[k][dataset]
         input_file = datasets_dir / f"{dataset}.k{k}.eulertigs.fa.gz"
         output_file = index_dir / f"{dataset}.k{k}"
 
@@ -71,8 +40,7 @@ def build_sshash(k, m_values):
         # Clean tmp directory (should be empty after each build anyway)
         subprocess.run(f"rm -rf {tmp_dir}/*", shell=True, check=True)
 
-        cmd = [
-            "/usr/bin/time", "-v", "-a", "-o", str(time_file),
+        cmd = common.timed_cmd([
             "./sshash", "build",
             "-i", str(input_file),
             "-k", str(k),
@@ -82,7 +50,7 @@ def build_sshash(k, m_values):
             "--verbose",
             "-d", str(tmp_dir),
             "-o", f"{output_file}.sshash"
-        ]
+        ], time_file)
 
         # Append stdout to .log, stderr to .json
         with open(log_file, "a") as log, open(json_file, "a") as js:
@@ -92,16 +60,17 @@ def build_sshash(k, m_values):
 # --- Main pipeline ---
 index_dir.mkdir(parents=True, exist_ok=True)
 results_dir.mkdir(parents=True, exist_ok=True)
+tmp_dir.mkdir(parents=True, exist_ok=True)
 
 # k = 31
-build_project(max_k63=False)
-build_sshash(31, m_values_k31)
+common.build_project(max_k63=False)
+build_sshash(31)
 
 # k = 63
-build_project(max_k63=True)
-build_sshash(63, m_values_k63)
+common.build_project(max_k63=True)
+build_sshash(63)
 
 # rebuild back to default
-build_project(max_k63=False)
+common.build_project(max_k63=False)
 
 print("\n All SSHash indexes built successfully. \n")
