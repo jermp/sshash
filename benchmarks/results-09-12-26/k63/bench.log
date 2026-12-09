@@ -1,0 +1,144 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash --hugepages 
+huge pages: 283115520 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 503.803
+positive lookup, batched (avg_nanosec_per_kmer) = 185.065
+negative lookup (avg_nanosec_per_kmer) 398.785
+negative lookup, batched (avg_nanosec_per_kmer) = 105.785
+access (avg_nanosec_per_kmer) = 273.863
+iterator (avg_nanosec_per_kmer) = 2.56407
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash --hugepages 
+huge pages: 283115520 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 500.98
+positive lookup, batched (avg_nanosec_per_kmer) = 184.205
+negative lookup (avg_nanosec_per_kmer) 396.647
+negative lookup, batched (avg_nanosec_per_kmer) = 103.016
+access (avg_nanosec_per_kmer) = 274.537
+iterator (avg_nanosec_per_kmer) = 2.55209
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash --hugepages 
+huge pages: 283115520 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 503.829
+positive lookup, batched (avg_nanosec_per_kmer) = 185.175
+negative lookup (avg_nanosec_per_kmer) 401.294
+negative lookup, batched (avg_nanosec_per_kmer) = 101.928
+access (avg_nanosec_per_kmer) = 274.217
+iterator (avg_nanosec_per_kmer) = 2.55176
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash --hugepages 
+huge pages: 532676608 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 481.619
+positive lookup, batched (avg_nanosec_per_kmer) = 149.873
+negative lookup (avg_nanosec_per_kmer) 420.426
+negative lookup, batched (avg_nanosec_per_kmer) = 104.052
+access (avg_nanosec_per_kmer) = 308.802
+iterator (avg_nanosec_per_kmer) = 2.53613
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash --hugepages 
+huge pages: 532676608 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 481.187
+positive lookup, batched (avg_nanosec_per_kmer) = 150.299
+negative lookup (avg_nanosec_per_kmer) 417.982
+negative lookup, batched (avg_nanosec_per_kmer) = 104.344
+access (avg_nanosec_per_kmer) = 309.1
+iterator (avg_nanosec_per_kmer) = 2.5378
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash --hugepages 
+huge pages: 532676608 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 479.809
+positive lookup, batched (avg_nanosec_per_kmer) = 151.583
+negative lookup (avg_nanosec_per_kmer) 422.605
+negative lookup, batched (avg_nanosec_per_kmer) = 104.403
+access (avg_nanosec_per_kmer) = 310.003
+iterator (avg_nanosec_per_kmer) = 2.52397
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash --hugepages 
+huge pages: 1625292800 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 582.941
+positive lookup, batched (avg_nanosec_per_kmer) = 193.708
+negative lookup (avg_nanosec_per_kmer) 458.574
+negative lookup, batched (avg_nanosec_per_kmer) = 110.904
+access (avg_nanosec_per_kmer) = 335.833
+iterator (avg_nanosec_per_kmer) = 2.54416
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash --hugepages 
+huge pages: 1625292800 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 582.658
+positive lookup, batched (avg_nanosec_per_kmer) = 193.995
+negative lookup (avg_nanosec_per_kmer) 459.104
+negative lookup, batched (avg_nanosec_per_kmer) = 111.58
+access (avg_nanosec_per_kmer) = 338.066
+iterator (avg_nanosec_per_kmer) = 2.54379
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash --hugepages 
+huge pages: 1625292800 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 583.525
+positive lookup, batched (avg_nanosec_per_kmer) = 193.422
+negative lookup (avg_nanosec_per_kmer) 459.291
+negative lookup, batched (avg_nanosec_per_kmer) = 111.679
+access (avg_nanosec_per_kmer) = 338.461
+iterator (avg_nanosec_per_kmer) = 2.54445
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 472.596
+positive lookup, batched (avg_nanosec_per_kmer) = 171.785
+negative lookup (avg_nanosec_per_kmer) 395.739
+negative lookup, batched (avg_nanosec_per_kmer) = 104.47
+access (avg_nanosec_per_kmer) = 263.422
+iterator (avg_nanosec_per_kmer) = 2.55748
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 475.046
+positive lookup, batched (avg_nanosec_per_kmer) = 172.921
+negative lookup (avg_nanosec_per_kmer) 395.894
+negative lookup, batched (avg_nanosec_per_kmer) = 104.448
+access (avg_nanosec_per_kmer) = 263.295
+iterator (avg_nanosec_per_kmer) = 2.55056
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 473.31
+positive lookup, batched (avg_nanosec_per_kmer) = 171.879
+negative lookup (avg_nanosec_per_kmer) 398.555
+negative lookup, batched (avg_nanosec_per_kmer) = 104.398
+access (avg_nanosec_per_kmer) = 264.23
+iterator (avg_nanosec_per_kmer) = 2.55546
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash --hugepages 
+huge pages: 1344274432 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 878.988
+positive lookup, batched (avg_nanosec_per_kmer) = 348.916
+negative lookup (avg_nanosec_per_kmer) 426.06
+negative lookup, batched (avg_nanosec_per_kmer) = 118.98
+access (avg_nanosec_per_kmer) = 369.911
+iterator (avg_nanosec_per_kmer) = 2.58368
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash --hugepages 
+huge pages: 1344274432 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 878.075
+positive lookup, batched (avg_nanosec_per_kmer) = 350.643
+negative lookup (avg_nanosec_per_kmer) 428.481
+negative lookup, batched (avg_nanosec_per_kmer) = 120.802
+access (avg_nanosec_per_kmer) = 369.04
+iterator (avg_nanosec_per_kmer) = 2.58084
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash --hugepages 
+huge pages: 1344274432 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 873.613
+positive lookup, batched (avg_nanosec_per_kmer) = 351.304
+negative lookup (avg_nanosec_per_kmer) 426.543
+negative lookup, batched (avg_nanosec_per_kmer) = 119.561
+access (avg_nanosec_per_kmer) = 368.96
+iterator (avg_nanosec_per_kmer) = 2.58354
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash --hugepages 
+huge pages: 5530189824 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 792.617
+positive lookup, batched (avg_nanosec_per_kmer) = 264.183
+negative lookup (avg_nanosec_per_kmer) 498.594
+negative lookup, batched (avg_nanosec_per_kmer) = 131.454
+access (avg_nanosec_per_kmer) = 502.067
+iterator (avg_nanosec_per_kmer) = 2.66036
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash --hugepages 
+huge pages: 5525995520 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 793.905
+positive lookup, batched (avg_nanosec_per_kmer) = 265.333
+negative lookup (avg_nanosec_per_kmer) 499.164
+negative lookup, batched (avg_nanosec_per_kmer) = 130.884
+access (avg_nanosec_per_kmer) = 497.107
+iterator (avg_nanosec_per_kmer) = 2.64913
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash --hugepages 
+huge pages: 5530189824 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 791.174
+positive lookup, batched (avg_nanosec_per_kmer) = 260.937
+negative lookup (avg_nanosec_per_kmer) 498.824
+negative lookup, batched (avg_nanosec_per_kmer) = 131.186
+access (avg_nanosec_per_kmer) = 502.197
+iterator (avg_nanosec_per_kmer) = 2.65818

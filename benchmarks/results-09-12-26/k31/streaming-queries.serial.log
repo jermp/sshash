@@ -1,0 +1,84 @@
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/cod-queries.mixed.fastq.gz --hugepages 
+huge pages: 463470592 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:57:38: performing queries from file '/mnt/hd2/pibiri/DNA/queries/cod-queries.mixed.fastq.gz'...
+2026-12-09 16:57:50: DONE
+==== query report:
+num_kmers = 262507590
+num_positive_kmers = 98556426 (37.5442%)
+num_negative_kmers = 163948665 (62.4548%)
+num_invalid_kmers = 2499 (0.000951972%)
+num_searches = 5229421/98556426 (5.30602%)
+num_extensions = 93327005/98556426 (94.694%)
+num_skipped_singleton_lookups = 147678
+num_bucket_cache_hits = 6705519
+elapsed = 11.308 sec / 0.188467 min / 43.0768 ns/kmer
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/kestrel-queries.mixed.fastq.gz --hugepages 
+huge pages: 1042284544 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:57:57: performing queries from file '/mnt/hd2/pibiri/DNA/queries/kestrel-queries.mixed.fastq.gz'...
+2026-12-09 16:58:05: DONE
+==== query report:
+num_kmers = 262492170
+num_positive_kmers = 108354359 (41.2791%)
+num_negative_kmers = 154135318 (58.72%)
+num_invalid_kmers = 2493 (0.000949743%)
+num_searches = 2966871/108354359 (2.73812%)
+num_extensions = 105387488/108354359 (97.2619%)
+num_skipped_singleton_lookups = 205840
+num_bucket_cache_hits = 8720051
+elapsed = 7.904 sec / 0.131733 min / 30.1114 ns/kmer
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/human-queries.mixed.fastq.gz --hugepages 
+huge pages: 2654994432 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:58:13: performing queries from file '/mnt/hd2/pibiri/DNA/queries/human-queries.mixed.fastq.gz'...
+2026-12-09 16:58:33: DONE
+==== query report:
+num_kmers = 323959757
+num_positive_kmers = 63702317 (19.6637%)
+num_negative_kmers = 260188961 (80.3152%)
+num_invalid_kmers = 68479 (0.0211381%)
+num_searches = 4424811/63702317 (6.94608%)
+num_extensions = 59277506/63702317 (93.0539%)
+num_skipped_singleton_lookups = 42620
+num_bucket_cache_hits = 1471749
+elapsed = 20.257 sec / 0.337617 min / 62.5294 ns/kmer
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/ncbi-virus-queries.mixed.fastq.gz --hugepages 
+huge pages: 331350016 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:58:45: performing queries from file '/mnt/hd2/pibiri/DNA/queries/ncbi-virus-queries.mixed.fastq.gz'...
+2026-12-09 16:58:53: DONE
+==== query report:
+num_kmers = 146679963
+num_positive_kmers = 14108777 (9.61875%)
+num_negative_kmers = 132468434 (90.3112%)
+num_invalid_kmers = 102752 (0.0700518%)
+num_searches = 647007/14108777 (4.58585%)
+num_extensions = 13461770/14108777 (95.4142%)
+num_skipped_singleton_lookups = 16238
+num_bucket_cache_hits = 1695721
+elapsed = 8.132 sec / 0.135533 min / 55.4404 ns/kmer
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/se-queries.mixed.fastq.gz --hugepages 
+huge pages: 1098907648 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:58:58: performing queries from file '/mnt/hd2/pibiri/DNA/queries/se-queries.mixed.fastq.gz'...
+2026-12-09 16:59:26: DONE
+==== query report:
+num_kmers = 220771194
+num_positive_kmers = 149704544 (67.8098%)
+num_negative_kmers = 71008273 (32.1637%)
+num_invalid_kmers = 58377 (0.0264423%)
+num_searches = 42474888/149704544 (28.3725%)
+num_extensions = 107229656/149704544 (71.6275%)
+num_skipped_singleton_lookups = 42939
+num_bucket_cache_hits = 2647435
+elapsed = 28.081 sec / 0.468017 min / 127.195 ns/kmer
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k31.sshash -q /mnt/hd2/pibiri/DNA/queries/hprc-queries.mixed.fastq.gz --hugepages 
+huge pages: 4823449600 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-09 16:59:46: performing queries from file '/mnt/hd2/pibiri/DNA/queries/hprc-queries.mixed.fastq.gz'...
+2026-12-09 17:00:08: DONE
+==== query report:
+num_kmers = 323975232
+num_positive_kmers = 65791107 (20.3074%)
+num_negative_kmers = 258115646 (79.6714%)
+num_invalid_kmers = 68479 (0.0211371%)
+num_searches = 6001013/65791107 (9.12131%)
+num_extensions = 59790094/65791107 (90.8787%)
+num_skipped_singleton_lookups = 20995
+num_bucket_cache_hits = 1103688
+elapsed = 22.285 sec / 0.371417 min / 68.7861 ns/kmer
