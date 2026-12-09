@@ -13,6 +13,7 @@ Environment variables:
   SSHASH_THREADS      threads for index construction (default: 32).
   SSHASH_BUILD_RAM_GB RAM budget in GB for index construction (default: 16).
   SSHASH_NO_HUGEPAGES set to disable --hugepages on Linux benchmarks.
+  SSHASH_QUERY_SET    streaming query sets: high (default), low, or mixed.
 """
 
 import os
@@ -49,7 +50,9 @@ queries_low_hit = {
 }
 queries_mixed_hit = {d: f"{d}-queries.mixed" for d in datasets}
 
-queries = queries_mixed_hit
+# Select with SSHASH_QUERY_SET = high | low | mixed (default: high).
+queries = {"high": queries_high_hit, "low": queries_low_hit,
+           "mixed": queries_mixed_hit}[os.environ.get("SSHASH_QUERY_SET", "high")]
 
 # ------------------------------
 #   Platform helpers

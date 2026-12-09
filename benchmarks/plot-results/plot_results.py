@@ -33,6 +33,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 
 # ------------------------------
 #   Conventions
@@ -42,9 +43,13 @@ DATASETS = ["cod", "kestrel", "human", "ncbi-virus", "se", "hprc"]
 LABELS = ["Cod", "Kestrel", "Human", "NCBI-v", "SE", "HPRC"]
 KS = [31, 63]
 
-COLOR_SERIAL = "#a0a0a0"   # one-at-a-time
-COLOR_BATCHED = "#2f9e44"  # batched
-COLOR_SINGLE = "#2f9e44"   # single-series panels (space, build RAM)
+COLOR_SERIAL = "#9ecae1"   # one-at-a-time (light blue)
+COLOR_BATCHED = "#a1d99b"  # batched (light green)
+EDGE_SERIAL = "#4a7fb0"
+EDGE_BATCHED = "#55915a"
+COLOR_SINGLE = "#a1d99b"   # single-series panels (space, build RAM)
+EDGE_SINGLE = "#55915a"
+EDGES = {COLOR_SERIAL: EDGE_SERIAL, COLOR_BATCHED: EDGE_BATCHED}
 
 plt.rcParams.update({
     "font.family": "sans-serif",
@@ -155,6 +160,7 @@ def read_build_ram(results_dir, k):
 
 def style_axis(ax, caption):
     ax.set_axisbelow(True)
+    ax.yaxis.set_major_locator(MaxNLocator(nbins=8))
     ax.yaxis.grid(True, color="#dddddd", linewidth=0.8)
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
@@ -170,7 +176,8 @@ def panel_bars(ax, data, series, caption):
     width = 0.8 / s
     for j, (key, color) in enumerate(series):
         xs = [i - 0.4 + width * (j + 0.5) for i in range(n)]
-        ax.bar(xs, [data[d][key] for d in datasets], width=width * 0.92, color=color)
+        ax.bar(xs, [data[d][key] for d in datasets], width=width * 0.92, color=color,
+               edgecolor=EDGES.get(color, EDGE_SINGLE), linewidth=0.7)
     ax.set_xticks(range(n))
     ax.set_xticklabels(labels, rotation=45, ha="right", fontweight="bold")
     ax.set_xlim(-0.6, n - 0.4)
@@ -179,7 +186,9 @@ def panel_bars(ax, data, series, caption):
 
 
 def figure_legend(fig, entries, ncol):
-    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for _, c in entries]
+    handles = [plt.Rectangle((0, 0), 1, 1, facecolor=c,
+                             edgecolor=EDGES.get(c, EDGE_SINGLE), linewidth=0.7)
+               for _, c in entries]
     fig.legend(handles, [name for name, _ in entries], ncol=ncol,
                loc="upper center", frameon=False, bbox_to_anchor=(0.5, 1.0),
                handlelength=1.2, handleheight=1.2, columnspacing=1.6)
