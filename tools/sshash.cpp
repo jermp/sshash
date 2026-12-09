@@ -14,6 +14,7 @@
 #include "build.cpp"
 #include "query.cpp"
 #include "permute.cpp"
+#include "machine.cpp"
 
 using namespace sshash;
 
@@ -90,6 +91,8 @@ int help(char* arg0) {
               << "  check     check correctness of a dictionary \n"
               << "  bench     run performance tests for a dictionary \n"
               << "  permute   permute a weighted input file \n"
+              << "  machine   measure the machine parameters (memory latency, overlapped "
+                 "fills, cache line, bandwidth) \n"
               << std::endl;
 
     return 0;
@@ -109,6 +112,8 @@ int main(int argc, char** argv) {
         return bench(argc - 1, argv + 1);
     } else if (tool == "permute") {
         return permute(argc - 1, argv + 1);
+    } else if (tool == "machine") {
+        return machine(argc - 1, argv + 1);
     }
     std::cout << "Unsupported tool '" << tool << "'.\n" << std::endl;
     return help(argv[0]);
