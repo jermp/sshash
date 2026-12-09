@@ -43,14 +43,13 @@ DATASETS = ["cod", "kestrel", "human", "ncbi-virus", "se", "hprc"]
 LABELS = ["Cod", "Kestrel", "Human", "NCBI-v", "SE", "HPRC"]
 KS = [31, 63]
 
-# The paper's palette (mildyellow/mildblue of the TikZ figures):
-# one-at-a-time = light yellow, batched = light blue.
-COLOR_SERIAL = "#EEE1AB"   # mildyellow, deepened
-COLOR_BATCHED = "#B9D4EE"  # mildblue, deepened
-EDGE_SERIAL = "#DEC97C"    # mildyellowborder
-EDGE_BATCHED = "#90B8E0"   # mildblueborder
-COLOR_SINGLE = "#B9D4EE"   # single-series panels (space, build RAM)
-EDGE_SINGLE = "#90B8E0"
+# Palette: slate blue + warm orange.
+COLOR_SERIAL = "#EBAD63"   # one-at-a-time (orange)
+COLOR_BATCHED = "#375C75"  # batched (slate blue)
+EDGE_SERIAL = "#C68A42"
+EDGE_BATCHED = "#24455C"
+COLOR_SINGLE = "#375C75"   # single-series panels (space, build RAM)
+EDGE_SINGLE = "#24455C"
 EDGES = {COLOR_SERIAL: EDGE_SERIAL, COLOR_BATCHED: EDGE_BATCHED}
 
 plt.rcParams.update({
