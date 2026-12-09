@@ -1,0 +1,916 @@
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/cod.k63.eulertigs.fa.gz -k 63 -m 24 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash 
+2026-12-09 16:46:07: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/cod.k63.eulertigs.fa.gz'...
+read 954555 sequences, 615768068 bases, 556585658 kmers
+num_kmers 556585658
+cost: 2.0 + 0.212662 [bits/kmer]
+max string length = 46783
+num bits per_absolute_offset = 30
+num bits per_relative_offset = 16
+num bits per_string_id = 20
+=== step 1 (encode strings): 1.64646 [sec] (2.95814 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.31.bin'...
+=== step 2 (compute minimizer tuples): 0.383341 [sec] (0.688737 [ns/kmer])
+merging 32 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.bin'
+=== step 3 (merging minimizer tuples): 1.05706 [sec] (1.89918 [ns/kmer])
+num_minimizers = 23767746
+num_minimizer_positions = 28604937
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 0.52251 [sec] (0.938777 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831167977191903.minimizers.0.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 0.777065 [sec] (1.39613 [ns/kmer])
+=== step 6 (merging minimizers tuples): 1.96661 [sec] (3.53335 [ns/kmer])
+num_bits_per_offset = 30
+max_list_id = 549421
+bits_for_list_id = 20
+num_bits_for_control = 31
+num_buckets_larger_than_1_not_in_skew_index 1012432/23767746 (4.25969%)
+num_buckets_in_skew_index 4848/23767746 (0.0203974%)
+max_bucket_size 779858
+log2_max_bucket_size 20
+num_partitions in skew index 8
+num_minimizer_positions_of_buckets_larger_than_1 4035175/28604937 (14.1066%)
+num_minimizer_positions_of_buckets_in_skew_index 1819296/28604937 (6.36008%)
+=== step 7.1 (build sparse index): 0.314662 [sec] (0.565343 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 5309585
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 3541428
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 1990872
+  partition = 3: num kmers in buckets of size > 512 and <= 1024: 1218965
+  partition = 4: num kmers in buckets of size > 1024 and <= 2048: 985735
+  partition = 5: num kmers in buckets of size > 2048 and <= 4096: 949451
+  partition = 6: num kmers in buckets of size > 4096 and <= 8192: 800579
+  partition = 7: num kmers in buckets of size > 8192 and <= 779858: 5645097
+num kmers in skew index = 20441712 (3.6727%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 5309585
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 5309585 kmers; bits/key = 1.97101
+    built positions[0] for 5309585 kmers; bits/key = 7.00006
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 3541428
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 3541428 kmers; bits/key = 1.98265
+    built positions[1] for 3541428 kmers; bits/key = 8.0001
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 1990872
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 1990872 kmers; bits/key = 2.00185
+    built positions[2] for 1990872 kmers; bits/key = 9.00018
+  lower = 512; upper = 1024; num_bits_per_pos = 10; num_kmers_in_partition = 1218965
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 1218965 kmers; bits/key = 2.00657
+    built positions[3] for 1218965 kmers; bits/key = 10.0003
+  lower = 1024; upper = 2048; num_bits_per_pos = 11; num_kmers_in_partition = 985735
+    building MPHF (PHastR) with 32 threads...
+    built mphs[4] for 985735 kmers; bits/key = 2.00611
+    built positions[4] for 985735 kmers; bits/key = 11.0004
+  lower = 2048; upper = 4096; num_bits_per_pos = 12; num_kmers_in_partition = 949451
+    building MPHF (PHastR) with 32 threads...
+    built mphs[5] for 949451 kmers; bits/key = 2.00636
+    built positions[5] for 949451 kmers; bits/key = 12.0004
+  lower = 4096; upper = 8192; num_bits_per_pos = 13; num_kmers_in_partition = 800579
+    building MPHF (PHastR) with 32 threads...
+    built mphs[6] for 800579 kmers; bits/key = 2.01253
+    built positions[6] for 800579 kmers; bits/key = 13.0004
+  lower = 8192; upper = 779858; num_bits_per_pos = 20; num_kmers_in_partition = 5645097
+    building MPHF (PHastR) with 32 threads...
+    built mphs[7] for 5645097 kmers; bits/key = 1.96775
+    built positions[7] for 5645097 kmers; bits/key = 20.0001
+=== step 7.2 (build skew index): 0.963111 [sec] (1.73039 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 95.7199%
+buckets with 2 minimizer positions = 2.31162%
+buckets with 3 minimizer positions = 0.790954%
+buckets with 4 minimizer positions = 0.365117%
+buckets with 5 minimizer positions = 0.205287%
+buckets with 6 minimizer positions = 0.12886%
+buckets with 7 minimizer positions = 0.0863607%
+buckets with 8 minimizer positions = 0.0613689%
+buckets with 9 minimizer positions = 0.0458394%
+buckets with 10 minimizer positions = 0.0356534%
+buckets with 11 minimizer positions = 0.0284798%
+buckets with 12 minimizer positions = 0.0229471%
+buckets with 13 minimizer positions = 0.0187018%
+buckets with 14 minimizer positions = 0.0162363%
+buckets with 15 minimizer positions = 0.0134258%
+buckets with 16 minimizer positions = 0.0115703%
+max_bucket_size = 779858
+=== step 7 (build sparse and skew index): 1.29988 [sec] (2.33545 [ns/kmer])
+=== total time: 7.65292 [sec] (13.7498 [ns/kmer])
+total index size: 317058884 [B] -- 317.059 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0833094 [bits/kmer] (1.95091 [bits/key]) -- 1.82808%
+  strings_offsets: 0.115799 [bits/kmer] -- 2.54101%
+  control_codewords: 1.32379 [bits/kmer] -- 29.0482%
+  mid_load_buckets: 0.217497 [bits/kmer] -- 4.7726%
+  begin_buckets_of_size: 3.85206e-06 [bits/kmer] -- 8.45269e-05%
+  strings: 2.21266 [bits/kmer] -- 48.5531%
+  skew_index: 0.604137 [bits/kmer] -- 13.2568%
+  weights: 2.6447e-06 [bits/kmer] -- 5.80334e-05%
+  --------------
+  total: 4.5572 [bits/kmer]
+2026-12-09 16:46:15: saving data structure to disk...
+2026-12-09 16:46:15: DONE
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/kestrel.k63.eulertigs.fa.gz -k 63 -m 24 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash 
+2026-12-09 16:46:15: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/kestrel.k63.eulertigs.fa.gz'...
+read 155784 sequences, 1164909275 bases, 1155250667 kmers
+num_kmers 1155250667
+cost: 2.0 + 0.0167212 [bits/kmer]
+max string length = 261876
+num bits per_absolute_offset = 31
+num bits per_relative_offset = 18
+num bits per_string_id = 18
+=== step 1 (encode strings): 2.87695 [sec] (2.49033 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.31.bin'...
+=== step 2 (compute minimizer tuples): 0.668827 [sec] (0.578945 [ns/kmer])
+merging 32 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.bin'
+=== step 3 (merging minimizer tuples): 1.98023 [sec] (1.71412 [ns/kmer])
+num_minimizers = 55676136
+num_minimizer_positions = 56371575
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 0.998222 [sec] (0.864074 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831175717339876.minimizers.0.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 1.53531 [sec] (1.32898 [ns/kmer])
+=== step 6 (merging minimizers tuples): 9.74896 [sec] (8.43883 [ns/kmer])
+num_bits_per_offset = 31
+max_list_id = 176718
+bits_for_list_id = 18
+num_bits_for_control = 32
+num_buckets_larger_than_1_not_in_skew_index 258909/55676136 (0.465027%)
+num_buckets_in_skew_index 738/55676136 (0.00132552%)
+max_bucket_size 1541
+log2_max_bucket_size 11
+num_partitions in skew index 5
+num_minimizer_positions_of_buckets_larger_than_1 850133/56371575 (1.50809%)
+num_minimizer_positions_of_buckets_in_skew_index 104953/56371575 (0.186181%)
+=== step 7.1 (build sparse index): 0.316524 [sec] (0.273987 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 907639
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 602734
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 352045
+  partition = 3: num kmers in buckets of size > 512 and <= 1024: 185440
+  partition = 4: num kmers in buckets of size > 1024 and <= 1541: 73077
+num kmers in skew index = 2120935 (0.183591%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 907639
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 907639 kmers; bits/key = 2.00676
+    built positions[0] for 907639 kmers; bits/key = 7.00042
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 602734
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 602734 kmers; bits/key = 2.01287
+    built positions[1] for 602734 kmers; bits/key = 8.00056
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 352045
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 352045 kmers; bits/key = 2.04069
+    built positions[2] for 352045 kmers; bits/key = 9.00103
+  lower = 512; upper = 1024; num_bits_per_pos = 10; num_kmers_in_partition = 185440
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 185440 kmers; bits/key = 2.02657
+    built positions[3] for 185440 kmers; bits/key = 10.0017
+  lower = 1024; upper = 1541; num_bits_per_pos = 11; num_kmers_in_partition = 73077
+    building MPHF (PHastR) with 32 threads...
+    built mphs[4] for 73077 kmers; bits/key = 2.10189
+    built positions[4] for 73077 kmers; bits/key = 11.0052
+=== step 7.2 (build skew index): 0.142092 [sec] (0.122997 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 99.5336%
+buckets with 2 minimizer positions = 0.317403%
+buckets with 3 minimizer positions = 0.065062%
+buckets with 4 minimizer positions = 0.0272864%
+buckets with 5 minimizer positions = 0.0143077%
+buckets with 6 minimizer positions = 0.00894279%
+buckets with 7 minimizer positions = 0.00607262%
+buckets with 8 minimizer positions = 0.00439506%
+buckets with 9 minimizer positions = 0.00323478%
+buckets with 10 minimizer positions = 0.00250556%
+buckets with 11 minimizer positions = 0.00205115%
+buckets with 12 minimizer positions = 0.00164703%
+buckets with 13 minimizer positions = 0.00145125%
+buckets with 14 minimizer positions = 0.00108844%
+buckets with 15 minimizer positions = 0.000916012%
+buckets with 16 minimizer positions = 0.000835187%
+max_bucket_size = 1541
+=== step 7 (build sparse and skew index): 0.559077 [sec] (0.483944 [ns/kmer])
+=== total time: 18.3676 [sec] (15.8992 [ns/kmer])
+total index size: 547678227 [B] -- 547.678 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0938071 [bits/kmer] (1.94645 [bits/key]) -- 2.47341%
+  strings_offsets: 0.0958242 [bits/kmer] -- 2.5266%
+  control_codewords: 1.54221 [bits/kmer] -- 40.6634%
+  mid_load_buckets: 0.0228128 [bits/kmer] -- 0.601505%
+  begin_buckets_of_size: 1.85587e-06 [bits/kmer] -- 4.89338e-05%
+  strings: 2.01672 [bits/kmer] -- 53.1749%
+  skew_index: 0.0212424 [bits/kmer] -- 0.560097%
+  weights: 1.27418e-06 [bits/kmer] -- 3.35964e-05%
+  --------------
+  total: 3.79262 [bits/kmer]
+2026-12-09 16:46:34: saving data structure to disk...
+2026-12-09 16:46:34: DONE
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/human.k63.eulertigs.fa.gz -k 63 -m 25 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash 
+2026-12-09 16:46:34: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/human.k63.eulertigs.fa.gz'...
+read 1000000 sequences, 1159508892 bases, 1097508892 kmers
+read 2000000 sequences, 2171598594 bases, 2047598594 kmers
+read 2642917 sequences, 2935176947 bases, 2771316093 kmers
+num_kmers 2771316093
+cost: 2.0 + 0.118255 [bits/kmer]
+max string length = 124282
+num bits per_absolute_offset = 32
+num bits per_relative_offset = 17
+num bits per_string_id = 22
+=== step 1 (encode strings): 13.2896 [sec] (4.7954 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.31.bin'...
+=== step 2 (compute minimizer tuples): 1.94087 [sec] (0.700341 [ns/kmer])
+merging 32 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.bin'
+processed 100000000 minimizer tuples
+=== step 3 (merging minimizer tuples): 5.01499 [sec] (1.80961 [ns/kmer])
+num_minimizers = 120668733
+num_minimizer_positions = 140943680
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 2.03647 [sec] (0.734839 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831194202763791.minimizers.0.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 3.59344 [sec] (1.29666 [ns/kmer])
+=== step 6 (merging minimizers tuples): 18.3196 [sec] (6.61043 [ns/kmer])
+num_bits_per_offset = 32
+max_list_id = 2004370
+bits_for_list_id = 21
+num_bits_for_control = 33
+num_buckets_larger_than_1_not_in_skew_index 3428990/120668733 (2.84166%)
+num_buckets_in_skew_index 30644/120668733 (0.0253951%)
+max_bucket_size 306638
+log2_max_bucket_size 19
+num_partitions in skew index 8
+num_minimizer_positions_of_buckets_larger_than_1 13847169/140943680 (9.82461%)
+num_minimizer_positions_of_buckets_in_skew_index 9887412/140943680 (7.01515%)
+=== step 7.1 (build sparse index): 1.30457 [sec] (0.470739 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 27286482
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 25284781
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 22113067
+  partition = 3: num kmers in buckets of size > 512 and <= 1024: 19429130
+  partition = 4: num kmers in buckets of size > 1024 and <= 2048: 18611193
+  partition = 5: num kmers in buckets of size > 2048 and <= 4096: 16115487
+  partition = 6: num kmers in buckets of size > 4096 and <= 8192: 14505995
+  partition = 7: num kmers in buckets of size > 8192 and <= 306638: 28808327
+num kmers in skew index = 172154462 (6.21201%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 27286482
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 27286482 kmers; bits/key = 1.94846
+    built positions[0] for 27286482 kmers; bits/key = 7.00001
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 25284781
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 25284781 kmers; bits/key = 1.94955
+    built positions[1] for 25284781 kmers; bits/key = 8.00001
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 22113067
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 22113067 kmers; bits/key = 1.95022
+    built positions[2] for 22113067 kmers; bits/key = 9.00002
+  lower = 512; upper = 1024; num_bits_per_pos = 10; num_kmers_in_partition = 19429130
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 19429130 kmers; bits/key = 1.95107
+    built positions[3] for 19429130 kmers; bits/key = 10
+  lower = 1024; upper = 2048; num_bits_per_pos = 11; num_kmers_in_partition = 18611193
+    building MPHF (PHastR) with 32 threads...
+    built mphs[4] for 18611193 kmers; bits/key = 1.95118
+    built positions[4] for 18611193 kmers; bits/key = 11
+  lower = 2048; upper = 4096; num_bits_per_pos = 12; num_kmers_in_partition = 16115487
+    building MPHF (PHastR) with 32 threads...
+    built mphs[5] for 16115487 kmers; bits/key = 1.9528
+    built positions[5] for 16115487 kmers; bits/key = 12
+  lower = 4096; upper = 8192; num_bits_per_pos = 13; num_kmers_in_partition = 14505995
+    building MPHF (PHastR) with 32 threads...
+    built mphs[6] for 14505995 kmers; bits/key = 1.95285
+    built positions[6] for 14505995 kmers; bits/key = 13
+  lower = 8192; upper = 306638; num_bits_per_pos = 19; num_kmers_in_partition = 28808327
+    building MPHF (PHastR) with 32 threads...
+    built mphs[7] for 28808327 kmers; bits/key = 1.94822
+    built positions[7] for 28808327 kmers; bits/key = 19
+=== step 7.2 (build skew index): 7.46646 [sec] (2.69419 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 97.1329%
+buckets with 2 minimizer positions = 1.66105%
+buckets with 3 minimizer positions = 0.468464%
+buckets with 4 minimizer positions = 0.208443%
+buckets with 5 minimizer positions = 0.11779%
+buckets with 6 minimizer positions = 0.0758274%
+buckets with 7 minimizer positions = 0.0526367%
+buckets with 8 minimizer positions = 0.0383107%
+buckets with 9 minimizer positions = 0.0291103%
+buckets with 10 minimizer positions = 0.0231344%
+buckets with 11 minimizer positions = 0.0188226%
+buckets with 12 minimizer positions = 0.0153619%
+buckets with 13 minimizer positions = 0.0129768%
+buckets with 14 minimizer positions = 0.0109498%
+buckets with 15 minimizer positions = 0.00938686%
+buckets with 16 minimizer positions = 0.0082656%
+max_bucket_size = 306638
+=== step 7 (build sparse and skew index): 8.86734 [sec] (3.19968 [ns/kmer])
+=== total time: 53.0622 [sec] (19.1469 [ns/kmer])
+total index size: 1676862335 [B] -- 1676.86 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0846823 [bits/kmer] (1.94484 [bits/key]) -- 1.74941%
+  strings_offsets: 0.11255 [bits/kmer] -- 2.32512%
+  control_codewords: 1.43689 [bits/kmer] -- 29.6839%
+  mid_load_buckets: 0.159891 [bits/kmer] -- 3.30312%
+  begin_buckets_of_size: 7.7364e-07 [bits/kmer] -- 1.59822e-05%
+  strings: 2.11826 [bits/kmer] -- 43.76%
+  skew_index: 0.928356 [bits/kmer] -- 19.1784%
+  weights: 5.31156e-07 [bits/kmer] -- 1.09729e-05%
+  --------------
+  total: 4.84062 [bits/kmer]
+2026-12-09 16:47:27: saving data structure to disk...
+2026-12-09 16:47:27: DONE
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/ncbi-virus.k63.eulertigs.fa.gz -k 63 -m 23 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash 
+2026-12-09 16:47:27: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/ncbi-virus.k63.eulertigs.fa.gz'...
+read 800231 sequences, 462130202 bases, 412515880 kmers
+num_kmers 412515880
+cost: 2.0 + 0.240545 [bits/kmer]
+max string length = 490374
+num bits per_absolute_offset = 29
+num bits per_relative_offset = 19
+num bits per_string_id = 20
+=== step 1 (encode strings): 1.24383 [sec] (3.01523 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.31.bin'...
+=== step 2 (compute minimizer tuples): 0.644845 [sec] (1.5632 [ns/kmer])
+merging 32 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.bin'
+=== step 3 (merging minimizer tuples): 0.770834 [sec] (1.86862 [ns/kmer])
+num_minimizers = 17519788
+num_minimizer_positions = 20312104
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 0.400114 [sec] (0.969936 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831247642429733.minimizers.0.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 0.560973 [sec] (1.35988 [ns/kmer])
+=== step 6 (merging minimizers tuples): 1.38416 [sec] (3.3554 [ns/kmer])
+num_bits_per_offset = 29
+max_list_id = 1021438
+bits_for_list_id = 20
+num_bits_for_control = 30
+num_buckets_larger_than_1_not_in_skew_index 1556617/17519788 (8.88491%)
+num_buckets_in_skew_index 26/17519788 (0.000148404%)
+max_bucket_size 647
+log2_max_bucket_size 10
+num_partitions in skew index 4
+num_minimizer_positions_of_buckets_larger_than_1 4345217/20312104 (21.3923%)
+num_minimizer_positions_of_buckets_in_skew_index 3742/20312104 (0.0184225%)
+=== step 7.1 (build sparse index): 0.272435 [sec] (0.660423 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 32085
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 14847
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 19182
+  partition = 3: num kmers in buckets of size > 512 and <= 647: 2549
+num kmers in skew index = 68663 (0.0166449%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 32085
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 32085 kmers; bits/key = 2.2595
+    built positions[0] for 32085 kmers; bits/key = 7.01138
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 14847
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 14847 kmers; bits/key = 2.57776
+    built positions[1] for 14847 kmers; bits/key = 8.02209
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 19182
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 19182 kmers; bits/key = 2.44479
+    built positions[2] for 19182 kmers; bits/key = 9.01845
+  lower = 512; upper = 647; num_bits_per_pos = 10; num_kmers_in_partition = 2549
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 2549 kmers; bits/key = 4.13652
+    built positions[3] for 2549 kmers; bits/key = 10.1436
+=== step 7.2 (build skew index): 0.005826 [sec] (0.0141231 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 91.1149%
+buckets with 2 minimizer positions = 5.8302%
+buckets with 3 minimizer positions = 1.64728%
+buckets with 4 minimizer positions = 0.625196%
+buckets with 5 minimizer positions = 0.30042%
+buckets with 6 minimizer positions = 0.162045%
+buckets with 7 minimizer positions = 0.0979921%
+buckets with 8 minimizer positions = 0.0617416%
+buckets with 9 minimizer positions = 0.0404457%
+buckets with 10 minimizer positions = 0.0282766%
+buckets with 11 minimizer positions = 0.020434%
+buckets with 12 minimizer positions = 0.0152285%
+buckets with 13 minimizer positions = 0.0107022%
+buckets with 14 minimizer positions = 0.00848184%
+buckets with 15 minimizer positions = 0.00652976%
+buckets with 16 minimizer positions = 0.00533682%
+max_bucket_size = 647
+=== step 7 (build sparse and skew index): 0.295532 [sec] (0.716414 [ns/kmer])
+=== total time: 5.30028 [sec] (12.8487 [ns/kmer])
+total index size: 207506422 [B] -- 207.506 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0828776 [bits/kmer] (1.95141 [bits/key]) -- 2.05947%
+  strings_offsets: 0.119202 [bits/kmer] -- 2.96212%
+  control_codewords: 1.27412 [bits/kmer] -- 31.6613%
+  mid_load_buckets: 0.305471 [bits/kmer] -- 7.59083%
+  begin_buckets_of_size: 5.19738e-06 [bits/kmer] -- 0.000129153%
+  strings: 2.24055 [bits/kmer] -- 55.6766%
+  skew_index: 0.00198807 [bits/kmer] -- 0.0494028%
+  weights: 3.56835e-06 [bits/kmer] -- 8.8672e-05%
+  --------------
+  total: 4.02421 [bits/kmer]
+2026-12-09 16:47:32: saving data structure to disk...
+2026-12-09 16:47:32: DONE
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/se.k63.eulertigs.fa.gz -k 63 -m 31 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash 
+2026-12-09 16:47:32: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/se.k63.eulertigs.fa.gz'...
+read 1000000 sequences, 195596653 bases, 133596653 kmers
+read 2000000 sequences, 328155468 bases, 204155468 kmers
+read 3000000 sequences, 461539333 bases, 275539333 kmers
+read 4000000 sequences, 595230806 bases, 347230806 kmers
+read 5000000 sequences, 730213776 bases, 420213776 kmers
+read 6000000 sequences, 866286185 bases, 494286185 kmers
+read 7000000 sequences, 1002901529 bases, 568901529 kmers
+read 8000000 sequences, 1142394085 bases, 646394085 kmers
+read 9000000 sequences, 1282878983 bases, 724878983 kmers
+read 10000000 sequences, 1425636398 bases, 805636398 kmers
+read 11000000 sequences, 1571133044 bases, 889133044 kmers
+read 12000000 sequences, 1720028668 bases, 976028668 kmers
+read 13000000 sequences, 1874571339 bases, 1068571339 kmers
+read 14000000 sequences, 2036208720 bases, 1168208720 kmers
+read 15000000 sequences, 2208992707 bases, 1278992707 kmers
+read 16000000 sequences, 2403498478 bases, 1411498478 kmers
+read 16636523 sequences, 2556368582 bases, 1524904156 kmers
+num_kmers 1524904156
+cost: 2.0 + 1.35283 [bits/kmer]
+max string length = 499189
+num bits per_absolute_offset = 32
+num bits per_relative_offset = 19
+num bits per_string_id = 24
+=== step 1 (encode strings): 8.25929 [sec] (5.41626 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.31.bin'...
+=== step 2 (compute minimizer tuples): 1.37563 [sec] (0.902109 [ns/kmer])
+merging 32 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.bin'
+processed 100000000 minimizer tuples
+=== step 3 (merging minimizer tuples): 4.23824 [sec] (2.77935 [ns/kmer])
+num_minimizers = 54826054
+num_minimizer_positions = 104862904
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 1.07987 [sec] (0.708155 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831252990668700.minimizers.0.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 2.53282 [sec] (1.66097 [ns/kmer])
+=== step 6 (merging minimizers tuples): 7.61509 [sec] (4.99381 [ns/kmer])
+num_bits_per_offset = 32
+max_list_id = 5189600
+bits_for_list_id = 23
+num_bits_for_control = 33
+num_buckets_larger_than_1_not_in_skew_index 10058683/54826054 (18.3465%)
+num_buckets_in_skew_index 91171/54826054 (0.166291%)
+max_bucket_size 273435
+log2_max_bucket_size 19
+num_partitions in skew index 8
+num_minimizer_positions_of_buckets_larger_than_1 48256663/104862904 (46.0188%)
+num_minimizer_positions_of_buckets_in_skew_index 11930041/104862904 (11.3768%)
+=== step 7.1 (build sparse index): 2.07729 [sec] (1.36224 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 94040821
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 30869964
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 15963079
+  partition = 3: num kmers in buckets of size > 512 and <= 1024: 7783818
+  partition = 4: num kmers in buckets of size > 1024 and <= 2048: 3557185
+  partition = 5: num kmers in buckets of size > 2048 and <= 4096: 2938483
+  partition = 6: num kmers in buckets of size > 4096 and <= 8192: 2276619
+  partition = 7: num kmers in buckets of size > 8192 and <= 273435: 11622841
+num kmers in skew index = 169052810 (11.0861%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 94040821
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 94040821 kmers; bits/key = 1.94572
+    built positions[0] for 94040821 kmers; bits/key = 7
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 30869964
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 30869964 kmers; bits/key = 1.94749
+    built positions[1] for 30869964 kmers; bits/key = 8.00001
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 15963079
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 15963079 kmers; bits/key = 1.95197
+    built positions[2] for 15963079 kmers; bits/key = 9.00002
+  lower = 512; upper = 1024; num_bits_per_pos = 10; num_kmers_in_partition = 7783818
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 7783818 kmers; bits/key = 1.96185
+    built positions[3] for 7783818 kmers; bits/key = 10
+  lower = 1024; upper = 2048; num_bits_per_pos = 11; num_kmers_in_partition = 3557185
+    building MPHF (PHastR) with 32 threads...
+    built mphs[4] for 3557185 kmers; bits/key = 1.97972
+    built positions[4] for 3557185 kmers; bits/key = 11.0001
+  lower = 2048; upper = 4096; num_bits_per_pos = 12; num_kmers_in_partition = 2938483
+    building MPHF (PHastR) with 32 threads...
+    built mphs[5] for 2938483 kmers; bits/key = 1.98688
+    built positions[5] for 2938483 kmers; bits/key = 12.0001
+  lower = 4096; upper = 8192; num_bits_per_pos = 13; num_kmers_in_partition = 2276619
+    building MPHF (PHastR) with 32 threads...
+    built mphs[6] for 2276619 kmers; bits/key = 2.00022
+    built positions[6] for 2276619 kmers; bits/key = 13.0002
+  lower = 8192; upper = 273435; num_bits_per_pos = 19; num_kmers_in_partition = 11622841
+    building MPHF (PHastR) with 32 threads...
+    built mphs[7] for 11622841 kmers; bits/key = 1.95532
+    built positions[7] for 11622841 kmers; bits/key = 19
+=== step 7.2 (build skew index): 9.90991 [sec] (6.49871 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 81.4872%
+buckets with 2 minimizer positions = 9.46557%
+buckets with 3 minimizer positions = 3.27842%
+buckets with 4 minimizer positions = 1.53993%
+buckets with 5 minimizer positions = 0.885161%
+buckets with 6 minimizer positions = 0.57504%
+buckets with 7 minimizer positions = 0.402267%
+buckets with 8 minimizer positions = 0.297448%
+buckets with 9 minimizer positions = 0.229955%
+buckets with 10 minimizer positions = 0.182269%
+buckets with 11 minimizer positions = 0.147973%
+buckets with 12 minimizer positions = 0.122369%
+buckets with 13 minimizer positions = 0.103095%
+buckets with 14 minimizer positions = 0.0881424%
+buckets with 15 minimizer positions = 0.0770054%
+buckets with 16 minimizer positions = 0.0665341%
+max_bucket_size = 273435
+=== step 7 (build sparse and skew index): 12.1042 [sec] (7.93768 [ns/kmer])
+=== total time: 37.2051 [sec] (24.3983 [ns/kmer])
+total index size: 1394336911 [B] -- 1394.34 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0699965 [bits/kmer] (1.94685 [bits/key]) -- 0.956888%
+  strings_offsets: 0.274587 [bits/kmer] -- 3.75375%
+  control_codewords: 1.18647 [bits/kmer] -- 16.2197%
+  mid_load_buckets: 1.01266 [bits/kmer] -- 13.8436%
+  begin_buckets_of_size: 1.40599e-06 [bits/kmer] -- 1.92206e-05%
+  strings: 3.35283 [bits/kmer] -- 45.8348%
+  skew_index: 1.41847 [bits/kmer] -- 19.3911%
+  weights: 9.65307e-07 [bits/kmer] -- 1.31962e-05%
+  --------------
+  total: 7.31501 [bits/kmer]
+2026-12-09 16:48:10: saving data structure to disk...
+2026-12-09 16:48:10: DONE
+./sshash build -i /mnt/hd2/pibiri/DNA/eulertigs/hprc.k63.eulertigs.fa.gz -k 63 -m 31 -g 16 -t 32 --verbose -d /mnt/hd2/pibiri/DNA/tmp_dir -o /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash 
+2026-12-09 16:48:10: building data structure...
+reading file '/mnt/hd2/pibiri/DNA/eulertigs/hprc.k63.eulertigs.fa.gz'...
+read 1000000 sequences, 123618042 bases, 61618042 kmers
+read 2000000 sequences, 248006699 bases, 124006699 kmers
+read 3000000 sequences, 373165849 bases, 187165849 kmers
+read 4000000 sequences, 499216806 bases, 251216806 kmers
+read 5000000 sequences, 626504126 bases, 316504126 kmers
+read 6000000 sequences, 754844978 bases, 382844978 kmers
+read 7000000 sequences, 884611558 bases, 450611558 kmers
+read 8000000 sequences, 1015719906 bases, 519719906 kmers
+read 9000000 sequences, 1148384128 bases, 590384128 kmers
+read 10000000 sequences, 1283305186 bases, 663305186 kmers
+read 11000000 sequences, 1420392618 bases, 738392618 kmers
+read 12000000 sequences, 1559905103 bases, 815905103 kmers
+read 13000000 sequences, 1702344045 bases, 896344045 kmers
+read 14000000 sequences, 1848153905 bases, 980153905 kmers
+read 15000000 sequences, 1998487611 bases, 1068487611 kmers
+read 16000000 sequences, 2153589528 bases, 1161589528 kmers
+read 17000000 sequences, 2314472162 bases, 1260472162 kmers
+read 18000000 sequences, 2483331066 bases, 1367331066 kmers
+read 19000000 sequences, 2661730312 bases, 1483730312 kmers
+read 20000000 sequences, 2852409810 bases, 1612409810 kmers
+read 21000000 sequences, 3060194564 bases, 1758194564 kmers
+read 22000000 sequences, 3290140238 bases, 1926140238 kmers
+read 23000000 sequences, 3552570970 bases, 2126570970 kmers
+read 24000000 sequences, 3863888905 bases, 2375888905 kmers
+read 25000000 sequences, 4253358029 bases, 2703358029 kmers
+read 26000000 sequences, 4780487647 bases, 3168487647 kmers
+read 27000000 sequences, 5604484526 bases, 3930484526 kmers
+read 28000000 sequences, 5925952935 bases, 4189952935 kmers
+read 29000000 sequences, 6039783917 bases, 4241783917 kmers
+read 30000000 sequences, 6153634902 bases, 4293634902 kmers
+read 31000000 sequences, 6267684053 bases, 4345684053 kmers
+read 32000000 sequences, 6381788267 bases, 4397788267 kmers
+read 33000000 sequences, 6496092541 bases, 4450092541 kmers
+read 34000000 sequences, 6610456809 bases, 4502456809 kmers
+read 35000000 sequences, 6725025608 bases, 4555025608 kmers
+read 36000000 sequences, 6839697388 bases, 4607697388 kmers
+read 37000000 sequences, 6954566139 bases, 4660566139 kmers
+read 38000000 sequences, 7069620814 bases, 4713620814 kmers
+read 39000000 sequences, 7184856392 bases, 4766856392 kmers
+read 40000000 sequences, 7300352498 bases, 4820352498 kmers
+read 41000000 sequences, 7415987203 bases, 4873987203 kmers
+read 42000000 sequences, 7531875755 bases, 4927875755 kmers
+read 43000000 sequences, 7647987237 bases, 4981987237 kmers
+read 44000000 sequences, 7764325565 bases, 5036325565 kmers
+read 45000000 sequences, 7880919196 bases, 5090919196 kmers
+read 46000000 sequences, 7997748943 bases, 5145748943 kmers
+read 47000000 sequences, 8114852221 bases, 5200852221 kmers
+read 48000000 sequences, 8232292777 bases, 5256292777 kmers
+read 49000000 sequences, 8349993383 bases, 5311993383 kmers
+read 50000000 sequences, 8468086161 bases, 5368086161 kmers
+read 51000000 sequences, 8586456588 bases, 5424456588 kmers
+read 52000000 sequences, 8705279881 bases, 5481279881 kmers
+read 53000000 sequences, 8824571697 bases, 5538571697 kmers
+read 54000000 sequences, 8944259928 bases, 5596259928 kmers
+read 55000000 sequences, 9064361649 bases, 5654361649 kmers
+read 56000000 sequences, 9185024212 bases, 5713024212 kmers
+read 57000000 sequences, 9306137968 bases, 5772137968 kmers
+read 58000000 sequences, 9427875971 bases, 5831875971 kmers
+read 59000000 sequences, 9550182119 bases, 5892182119 kmers
+read 59568965 sequences, 9620061299 bases, 5926785469 kmers
+num_kmers 5926785469
+cost: 2.0 + 1.2463 [bits/kmer]
+max string length = 27681
+num bits per_absolute_offset = 34
+num bits per_relative_offset = 15
+num bits per_string_id = 26
+=== step 1 (encode strings): 31.0138 [sec] (5.23282 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.1.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.2.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.3.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.4.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.5.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.6.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.7.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.8.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.9.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.10.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.11.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.12.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.13.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.14.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.15.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.16.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.17.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.18.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.19.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.20.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.21.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.22.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.23.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.24.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.25.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.26.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.27.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.28.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.29.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.30.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.31.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.32.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.33.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.34.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.35.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.36.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.37.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.38.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.39.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.40.bin'...
+=== step 2 (compute minimizer tuples): 12.1493 [sec] (2.0499 [ns/kmer])
+merging 41 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.bin'
+processed 100000000 minimizer tuples
+processed 200000000 minimizer tuples
+processed 300000000 minimizer tuples
+processed 400000000 minimizer tuples
+=== step 3 (merging minimizer tuples): 17.5684 [sec] (2.96424 [ns/kmer])
+num_minimizers = 232421709
+num_minimizer_positions = 403392667
+building minimizers MPHF (PHastR) with 32 threads in external memory...
+=== step 4 (build mphf): 4.11175 [sec] (0.693758 [ns/kmer])
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.0.bin'...
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.1.bin'...
+=== step 5 (replacing minimizer values with MPHF hashes): 9.33414 [sec] (1.57491 [ns/kmer])
+merging 2 runs, at most 262144 at a time
+saving to file '/mnt/hd2/pibiri/DNA/tmp_dir/sshash.tmp.run_1796831290527760851.minimizers.bin'
+processed 100000000 minimizer tuples
+processed 200000000 minimizer tuples
+processed 300000000 minimizer tuples
+processed 400000000 minimizer tuples
+=== step 6 (merging minimizers tuples): 39.6091 [sec] (6.68306 [ns/kmer])
+num_bits_per_offset = 34
+max_list_id = 44116312
+bits_for_list_id = 26
+num_bits_for_control = 35
+num_buckets_larger_than_1_not_in_skew_index 66704283/232421709 (28.6997%)
+num_buckets_in_skew_index 144745/232421709 (0.0622769%)
+max_bucket_size 264598
+log2_max_bucket_size 19
+num_partitions in skew index 8
+num_minimizer_positions_of_buckets_larger_than_1 193836440/403392667 (48.0516%)
+num_minimizer_positions_of_buckets_in_skew_index 43983546/403392667 (10.9034%)
+=== step 7.1 (build sparse index): 9.77953 [sec] (1.65006 [ns/kmer])
+  partition = 0: num kmers in buckets of size > 64 and <= 128: 93367293
+  partition = 1: num kmers in buckets of size > 128 and <= 256: 83399607
+  partition = 2: num kmers in buckets of size > 256 and <= 512: 73253589
+  partition = 3: num kmers in buckets of size > 512 and <= 1024: 67340565
+  partition = 4: num kmers in buckets of size > 1024 and <= 2048: 57590314
+  partition = 5: num kmers in buckets of size > 2048 and <= 4096: 45958672
+  partition = 6: num kmers in buckets of size > 4096 and <= 8192: 36082925
+  partition = 7: num kmers in buckets of size > 8192 and <= 264598: 93914455
+num kmers in skew index = 550907420 (9.29521%)
+  lower = 64; upper = 128; num_bits_per_pos = 7; num_kmers_in_partition = 93367293
+    building MPHF (PHastR) with 32 threads...
+    built mphs[0] for 93367293 kmers; bits/key = 1.94595
+    built positions[0] for 93367293 kmers; bits/key = 7
+  lower = 128; upper = 256; num_bits_per_pos = 8; num_kmers_in_partition = 83399607
+    building MPHF (PHastR) with 32 threads...
+    built mphs[1] for 83399607 kmers; bits/key = 1.94631
+    built positions[1] for 83399607 kmers; bits/key = 8
+  lower = 256; upper = 512; num_bits_per_pos = 9; num_kmers_in_partition = 73253589
+    building MPHF (PHastR) with 32 threads...
+    built mphs[2] for 73253589 kmers; bits/key = 1.94609
+    built positions[2] for 73253589 kmers; bits/key = 9
+  lower = 512; upper = 1024; num_bits_per_pos = 10; num_kmers_in_partition = 67340565
+    building MPHF (PHastR) with 32 threads...
+    built mphs[3] for 67340565 kmers; bits/key = 1.94618
+    built positions[3] for 67340565 kmers; bits/key = 10
+  lower = 1024; upper = 2048; num_bits_per_pos = 11; num_kmers_in_partition = 57590314
+    building MPHF (PHastR) with 32 threads...
+    built mphs[4] for 57590314 kmers; bits/key = 1.94649
+    built positions[4] for 57590314 kmers; bits/key = 11
+  lower = 2048; upper = 4096; num_bits_per_pos = 12; num_kmers_in_partition = 45958672
+    building MPHF (PHastR) with 32 threads...
+    built mphs[5] for 45958672 kmers; bits/key = 1.94646
+    built positions[5] for 45958672 kmers; bits/key = 12
+  lower = 4096; upper = 8192; num_bits_per_pos = 13; num_kmers_in_partition = 36082925
+    building MPHF (PHastR) with 32 threads...
+    built mphs[6] for 36082925 kmers; bits/key = 1.94875
+    built positions[6] for 36082925 kmers; bits/key = 13
+  lower = 8192; upper = 264598; num_bits_per_pos = 19; num_kmers_in_partition = 93914455
+    building MPHF (PHastR) with 32 threads...
+    built mphs[7] for 93914455 kmers; bits/key = 1.94558
+    built positions[7] for 93914455 kmers; bits/key = 19
+=== step 7.2 (build skew index): 35.0415 [sec] (5.9124 [ns/kmer])
+=== bucket statistics (less) === 
+buckets with 1 minimizer positions = 71.238%
+buckets with 2 minimizer positions = 18.9811%
+buckets with 3 minimizer positions = 5.80842%
+buckets with 4 minimizer positions = 1.79197%
+buckets with 5 minimizer positions = 0.685764%
+buckets with 6 minimizer positions = 0.350345%
+buckets with 7 minimizer positions = 0.218777%
+buckets with 8 minimizer positions = 0.152348%
+buckets with 9 minimizer positions = 0.111999%
+buckets with 10 minimizer positions = 0.0856749%
+buckets with 11 minimizer positions = 0.0672601%
+buckets with 12 minimizer positions = 0.0542505%
+buckets with 13 minimizer positions = 0.0442231%
+buckets with 14 minimizer positions = 0.0365848%
+buckets with 15 minimizer positions = 0.0311679%
+buckets with 16 minimizer positions = 0.0266176%
+max_bucket_size = 264598
+=== step 7 (build sparse and skew index): 45.8521 [sec] (7.73642 [ns/kmer])
+=== total time: 159.639 [sec] (26.9351 [ns/kmer])
+total index size: 5587345804 [B] -- 5587.35 [MB]
+SPACE BREAKDOWN:
+  mphf: 0.0762727 [bits/kmer] (1.94496 [bits/key]) -- 1.01133%
+  strings_offsets: 0.273643 [bits/kmer] -- 3.62834%
+  control_codewords: 1.37254 [bits/kmer] -- 18.1991%
+  mid_load_buckets: 1.11198 [bits/kmer] -- 14.7441%
+  begin_buckets_of_size: 3.61748e-07 [bits/kmer] -- 4.79655e-06%
+  strings: 3.2463 [bits/kmer] -- 43.044%
+  skew_index: 1.46109 [bits/kmer] -- 19.3732%
+  weights: 2.48364e-07 [bits/kmer] -- 3.29316e-06%
+  --------------
+  total: 7.54182 [bits/kmer]
+2026-12-09 16:50:50: saving data structure to disk...
+2026-12-09 16:50:50: DONE
