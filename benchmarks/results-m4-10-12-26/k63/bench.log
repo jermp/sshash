@@ -1,0 +1,126 @@
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/cod.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 382.761
+positive lookup, batched (avg_nanosec_per_kmer) = 177.807
+negative lookup (avg_nanosec_per_kmer) 293.816
+negative lookup, batched (avg_nanosec_per_kmer) = 113.377
+access (avg_nanosec_per_kmer) = 471.733
+iterator (avg_nanosec_per_kmer) = 2.4343
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/cod.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 379.68
+positive lookup, batched (avg_nanosec_per_kmer) = 174.738
+negative lookup (avg_nanosec_per_kmer) 295.441
+negative lookup, batched (avg_nanosec_per_kmer) = 110.957
+access (avg_nanosec_per_kmer) = 470.693
+iterator (avg_nanosec_per_kmer) = 2.43352
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/cod.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 378.885
+positive lookup, batched (avg_nanosec_per_kmer) = 174.125
+negative lookup (avg_nanosec_per_kmer) 295.966
+negative lookup, batched (avg_nanosec_per_kmer) = 112.471
+access (avg_nanosec_per_kmer) = 470.723
+iterator (avg_nanosec_per_kmer) = 2.43205
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/kestrel.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 380.045
+positive lookup, batched (avg_nanosec_per_kmer) = 148.033
+negative lookup (avg_nanosec_per_kmer) 842.354
+negative lookup, batched (avg_nanosec_per_kmer) = 104.576
+access (avg_nanosec_per_kmer) = 479.944
+iterator (avg_nanosec_per_kmer) = 2.42725
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/kestrel.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 380.263
+positive lookup, batched (avg_nanosec_per_kmer) = 147.509
+negative lookup (avg_nanosec_per_kmer) 334.096
+negative lookup, batched (avg_nanosec_per_kmer) = 105.78
+access (avg_nanosec_per_kmer) = 479.854
+iterator (avg_nanosec_per_kmer) = 2.42674
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/kestrel.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 379.036
+positive lookup, batched (avg_nanosec_per_kmer) = 148.992
+negative lookup (avg_nanosec_per_kmer) 334.417
+negative lookup, batched (avg_nanosec_per_kmer) = 104.943
+access (avg_nanosec_per_kmer) = 479.752
+iterator (avg_nanosec_per_kmer) = 2.42747
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/human.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 465.995
+positive lookup, batched (avg_nanosec_per_kmer) = 177.905
+negative lookup (avg_nanosec_per_kmer) 980.87
+negative lookup, batched (avg_nanosec_per_kmer) = 112.011
+access (avg_nanosec_per_kmer) = 563.178
+iterator (avg_nanosec_per_kmer) = 2.42074
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/human.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 464.313
+positive lookup, batched (avg_nanosec_per_kmer) = 175.497
+negative lookup (avg_nanosec_per_kmer) 369.178
+negative lookup, batched (avg_nanosec_per_kmer) = 113.967
+access (avg_nanosec_per_kmer) = 561.238
+iterator (avg_nanosec_per_kmer) = 2.42516
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/human.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 465.14
+positive lookup, batched (avg_nanosec_per_kmer) = 176.331
+negative lookup (avg_nanosec_per_kmer) 368.92
+negative lookup, batched (avg_nanosec_per_kmer) = 113.667
+access (avg_nanosec_per_kmer) = 561.883
+iterator (avg_nanosec_per_kmer) = 2.42717
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 351.564
+positive lookup, batched (avg_nanosec_per_kmer) = 174.121
+negative lookup (avg_nanosec_per_kmer) 289.608
+negative lookup, batched (avg_nanosec_per_kmer) = 113.985
+access (avg_nanosec_per_kmer) = 456.894
+iterator (avg_nanosec_per_kmer) = 2.43861
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 351.22
+positive lookup, batched (avg_nanosec_per_kmer) = 173.969
+negative lookup (avg_nanosec_per_kmer) 288.423
+negative lookup, batched (avg_nanosec_per_kmer) = 113.478
+access (avg_nanosec_per_kmer) = 457.262
+iterator (avg_nanosec_per_kmer) = 2.43576
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 350.488
+positive lookup, batched (avg_nanosec_per_kmer) = 173.888
+negative lookup (avg_nanosec_per_kmer) 288.982
+negative lookup, batched (avg_nanosec_per_kmer) = 113.604
+access (avg_nanosec_per_kmer) = 456.954
+iterator (avg_nanosec_per_kmer) = 2.43614
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/se.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 679.846
+positive lookup, batched (avg_nanosec_per_kmer) = 227.538
+negative lookup (avg_nanosec_per_kmer) 359.927
+negative lookup, batched (avg_nanosec_per_kmer) = 114.572
+access (avg_nanosec_per_kmer) = 663.596
+iterator (avg_nanosec_per_kmer) = 2.73923
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/se.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 681.346
+positive lookup, batched (avg_nanosec_per_kmer) = 226.491
+negative lookup (avg_nanosec_per_kmer) 358.651
+negative lookup, batched (avg_nanosec_per_kmer) = 114.445
+access (avg_nanosec_per_kmer) = 661.605
+iterator (avg_nanosec_per_kmer) = 2.44254
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/se.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 679.435
+positive lookup, batched (avg_nanosec_per_kmer) = 225.951
+negative lookup (avg_nanosec_per_kmer) 359.445
+negative lookup, batched (avg_nanosec_per_kmer) = 115.329
+access (avg_nanosec_per_kmer) = 657.613
+iterator (avg_nanosec_per_kmer) = 2.44242
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/hprc.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 662.629
+positive lookup, batched (avg_nanosec_per_kmer) = 206.911
+negative lookup (avg_nanosec_per_kmer) 411.335
+negative lookup, batched (avg_nanosec_per_kmer) = 125.441
+access (avg_nanosec_per_kmer) = 907.374
+iterator (avg_nanosec_per_kmer) = 2.4925
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/hprc.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 662.647
+positive lookup, batched (avg_nanosec_per_kmer) = 209.55
+negative lookup (avg_nanosec_per_kmer) 419.16
+negative lookup, batched (avg_nanosec_per_kmer) = 125.016
+access (avg_nanosec_per_kmer) = 910.987
+iterator (avg_nanosec_per_kmer) = 2.4956
+./sshash bench -i /Users/jermp/sshash-indexes-phastr/hprc.k63.sshash 
+positive lookup (avg_nanosec_per_kmer) = 663.173
+positive lookup, batched (avg_nanosec_per_kmer) = 208.004
+negative lookup (avg_nanosec_per_kmer) 419.647
+negative lookup, batched (avg_nanosec_per_kmer) = 125.806
+access (avg_nanosec_per_kmer) = 914.813
+iterator (avg_nanosec_per_kmer) = 2.49239
