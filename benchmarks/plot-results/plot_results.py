@@ -15,11 +15,16 @@ one panel per k):
 
     queries.pdf          (a,b) positive lookups, (c,d) negative lookups,
                          (e,f) streaming queries -- one-at-a-time vs batched
+    speedups.pdf         same panels, but the relative results: the speedup
+                         of batched over one-at-a-time; with --compare, a
+                         second results directory (e.g., another machine)
+                         is shown side by side
     space-and-build.pdf  (a,b) index space in bits/k-mer,
                          (c,d) construction peak RAM in GB
                          (generated only if the build logs are present)
 
 Usage: python3 plot_results.py <results_dir> [-o <output_dir>]
+           [--compare <results_dir_2> --labels <label_1> <label_2>]
        (default output: <results_dir>/plots)
 """
 
@@ -231,6 +236,63 @@ def plot_queries(results_dir, out_dir):
     print(f"wrote {out}")
 
 
+def speedup_rows(results_dir):
+    """Rows of (panel_name, {k: {dataset: speedup}}) for one results directory."""
+    bench = {k: read_bench(results_dir, k) for k in KS}
+    streaming = {k: read_streaming(results_dir, k) for k in KS}
+    rows = []
+    if all(bench.values()):
+        rows.append(("Lookup$^+$", {k: {d: v["pos_serial"] / v["pos_batched"]
+                                        for d, v in bench[k].items()} for k in KS}))
+        rows.append(("Lookup$^-$", {k: {d: v["neg_serial"] / v["neg_batched"]
+                                        for d, v in bench[k].items()} for k in KS}))
+    if all(streaming.values()):
+        rows.append(("streaming Lookup", {k: {d: v["serial"] / v["batched"]
+                                              for d, v in streaming[k].items()} for k in KS}))
+    return rows
+
+
+def plot_speedups(sources, out_dir):
+    """sources: [(label, results_dir), ...] (one or two); one bar series each."""
+    per_source = [(label, speedup_rows(rd)) for label, rd in sources]
+    per_source = [(label, rows) for label, rows in per_source if rows]
+    if not per_source:
+        print("speedups: no bench.json / streaming-queries json found -- skipped")
+        return
+    row_names = [name for name, _ in per_source[0][1]]
+
+    fig, axes = plt.subplots(len(row_names), 2, figsize=(7.2, 2.6 * len(row_names)))
+    if len(row_names) == 1:
+        axes = [axes]
+    colors = [COLOR_SERIAL, COLOR_BATCHED]
+    panel = 0
+    for r, name in enumerate(row_names):
+        for c, k in enumerate(KS):
+            data, series = {}, []
+            for j, (label, rows) in enumerate(per_source):
+                for row_name, per_k in rows:
+                    if row_name == name:
+                        for d, v in per_k[k].items():
+                            data.setdefault(d, {})[label] = v
+                series.append((label, colors[j]))
+            caption = f"({chr(ord('a') + panel)}) {name}, k = {k}"
+            panel_bars(axes[r][c], data, series, caption)
+            axes[r][c].axhline(1.0, color="#999999", linewidth=0.8, linestyle="--")
+            if c == 0:
+                axes[r][c].set_ylabel("speedup ($\\times$)")
+            panel += 1
+    if len(per_source) > 1:
+        figure_legend(fig, [(label, colors[j]) for j, (label, _) in enumerate(per_source)],
+                      ncol=len(per_source))
+        fig.tight_layout(rect=(0, 0, 1, 0.96))
+    else:
+        fig.tight_layout(rect=(0, 0, 1, 0.99))
+    out = out_dir / "speedups.pdf"
+    fig.savefig(out)
+    plt.close(fig)
+    print(f"wrote {out}")
+
+
 def plot_space_and_build(results_dir, out_dir):
     space = {k: read_space(results_dir, k) for k in KS}
     ram = {k: read_build_ram(results_dir, k) for k in KS}
@@ -271,6 +333,11 @@ def main():
     parser.add_argument("results_dir", help="e.g., benchmarks/results-09-12-26")
     parser.add_argument("-o", "--output_dir", default=None,
                         help="default: <results_dir>/plots")
+    parser.add_argument("--compare", default=None, metavar="RESULTS_DIR_2",
+                        help="second results directory for the speedups plot "
+                             "(e.g., the same benchmark on another machine)")
+    parser.add_argument("--labels", nargs=2, default=None, metavar=("L1", "L2"),
+                        help="legend labels for <results_dir> and --compare")
     args = parser.parse_args()
 
     results_dir = Path(args.results_dir)
@@ -279,7 +346,15 @@ def main():
     out_dir = Path(args.output_dir) if args.output_dir else results_dir / "plots"
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    sources = [(args.labels[0] if args.labels else results_dir.name, results_dir)]
+    if args.compare:
+        compare_dir = Path(args.compare)
+        if not compare_dir.is_dir():
+            sys.exit(f"not a directory: {compare_dir}")
+        sources.append((args.labels[1] if args.labels else compare_dir.name, compare_dir))
+
     plot_queries(results_dir, out_dir)
+    plot_speedups(sources, out_dir)
     plot_space_and_build(results_dir, out_dir)
 
 

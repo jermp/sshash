@@ -13,6 +13,13 @@ one panel per k):
   queries (ns per query), one-at-a-time vs. batched, for k=31 and k=63.
   Lookups are averaged over the runs in `bench.json`; streaming numbers
   come from `streaming-queries.{serial,batched}.json`.
+- `speedups.pdf`: the same panels, but relative — the speedup of the
+  batched engine over one-at-a-time. With `--compare <results_dir_2>`
+  (and optional `--labels <l1> <l2>`), a second results directory is
+  shown side by side, e.g. the same benchmark on another machine:
+
+      python3 plot_results.py ../results-09-12-26 \
+          --compare ../results-m4-10-12-26 --labels "Intel Xeon" "Apple M4"
 - `space-and-build.pdf`: index space in bits/k-mer (parsed from the
   `total: ... [bits/kmer]` lines of `build.log`) and construction peak
   RAM in GB (parsed from the GNU `time -v` blocks of `build.time.log`).
