@@ -82,6 +82,21 @@ void perf_test_lookup_access(Dict const& dict, essentials::json_lines& perf_stat
         std::cout << "positive lookup, batched (avg_nanosec_per_kmer) = " << nanosec_per_batched
                   << std::endl;
         perf_stats.add("positive lookup, batched (avg_nanosec_per_kmer)", nanosec_per_batched);
+
+        /* verify, outside the timed region: batched results must be
+           identical to one-at-a-time lookups */
+        uint64_t num_mismatches = 0;
+        for (uint64_t i = 0; i != lookup_queries.size(); ++i) {
+            auto expected = dict.lookup(lookup_queries[i].c_str());
+            if (!equal_lookup_result(expected, results[i])) num_mismatches += 1;
+        }
+        if (num_mismatches != 0) {
+            std::cerr << "ERROR: positive batched lookups: " << num_mismatches
+                      << " results differ from one-at-a-time lookup" << std::endl;
+            std::exit(1);
+        }
+        std::cout << "positive batched lookups: results identical to one-at-a-time on "
+                  << lookup_queries.size() << " kmers" << std::endl;
     }
 
     {
@@ -122,6 +137,21 @@ void perf_test_lookup_access(Dict const& dict, essentials::json_lines& perf_stat
         std::cout << "negative lookup, batched (avg_nanosec_per_kmer) = " << nanosec_per_batched
                   << std::endl;
         perf_stats.add("negative lookup, batched (avg_nanosec_per_kmer)", nanosec_per_batched);
+
+        /* verify, outside the timed region: batched results must be
+           identical to one-at-a-time lookups */
+        uint64_t num_mismatches = 0;
+        for (uint64_t i = 0; i != lookup_queries.size(); ++i) {
+            auto expected = dict.lookup(lookup_queries[i].c_str());
+            if (!equal_lookup_result(expected, results[i])) num_mismatches += 1;
+        }
+        if (num_mismatches != 0) {
+            std::cerr << "ERROR: negative batched lookups: " << num_mismatches
+                      << " results differ from one-at-a-time lookup" << std::endl;
+            std::exit(1);
+        }
+        std::cout << "negative batched lookups: results identical to one-at-a-time on "
+                  << lookup_queries.size() << " kmers" << std::endl;
     }
 
     {
