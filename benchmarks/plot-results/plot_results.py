@@ -31,6 +31,7 @@ Usage: python3 plot_results.py <results_dir> [-o <output_dir>]
 import argparse
 import json
 import re
+import statistics
 import sys
 from pathlib import Path
 
@@ -83,7 +84,8 @@ def load_json_lines(path):
 
 
 def read_bench(results_dir, k):
-    """bench.json: several runs per dataset; average them.
+    """bench.json: several runs per dataset; take the median, which is
+    robust to a cold-start first run that pages the index in.
     Returns {dataset: {"pos_serial":..., "pos_batched":..., "neg_serial":..., "neg_batched":...}}"""
     path = results_dir / f"k{k}" / "bench.json"
     if not path.exists():
@@ -102,7 +104,7 @@ def read_bench(results_dir, k):
             continue
         for key, field in fields.items():
             acc[d][key].append(float(record[field]))
-    return {d: {key: sum(v) / len(v) for key, v in vals.items() if v}
+    return {d: {key: statistics.median(v) for key, v in vals.items() if v}
             for d, vals in acc.items() if vals["pos_serial"]}
 
 
