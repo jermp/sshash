@@ -14,6 +14,12 @@ Environment variables:
   SSHASH_BUILD_RAM_GB RAM budget in GB for index construction (default: 16).
   SSHASH_NO_HUGEPAGES set to disable --hugepages on Linux benchmarks.
   SSHASH_QUERY_SET    streaming query sets: high (default), low, or mixed.
+  SSHASH_END_TO_END   set to time reading the whole gzipped query file
+                      rather than pre-parsed in-memory reads (streaming
+                      queries only).
+  SSHASH_MAX_READS    reads queried per file with in-memory parsing
+                      (default: 1000000).
+  SSHASH_QUERY_RUNS   runs per streaming-query configuration (default: 3).
 """
 
 import os

@@ -6,8 +6,16 @@ mini-batched engine (--batched). Results go to separate log files
 (streaming-queries.serial.log / streaming-queries.batched.log) per k.
 On Linux, the index is backed by huge pages (--hugepages), the
 configuration used in the paper; set SSHASH_NO_HUGEPAGES to disable.
+
+By default, queries the first SSHASH_MAX_READS reads (default 10^6) of
+each file, pre-parsed in memory (--in-memory), so that the reported
+time excludes all input and decompression overhead; set
+SSHASH_END_TO_END to time reading the whole gzipped file instead.
+Each configuration is run SSHASH_QUERY_RUNS times (default 3).
+
 Run from a cmake build directory of this repository."""
 
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -25,8 +33,12 @@ results_dir = Path(f"results-{log_label}")
 
 modes = ["serial", "batched"]
 
+in_memory = "SSHASH_END_TO_END" not in os.environ
+max_reads = os.environ.get("SSHASH_MAX_READS", "1000000")
+runs = int(os.environ.get("SSHASH_QUERY_RUNS", "3"))
 
-def run_streaming(k, runs=1):
+
+def run_streaming(k, runs=runs):
     out_dir = results_dir / f"k{k}"
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -44,6 +56,8 @@ def run_streaming(k, runs=1):
                 cmd = ["./sshash", "query", "-i", str(index_path), "-q", str(query_path)]
                 if mode == "batched":
                     cmd.append("--batched")
+                if in_memory:
+                    cmd.extend(["--in-memory", "--max-reads", max_reads])
                 if common.use_hugepages():
                     cmd.append("--hugepages")
                 # Append stdout to .log, stderr to .json
