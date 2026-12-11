@@ -93,6 +93,13 @@ struct dictionary  //
     streaming_query_from_file(std::string const& filename, bool multiline,
                               bool batched = false, bool async_io = false) const;
 
+    /* Runs the streaming queries over sequences already parsed in memory
+       (see load_query_sequences), so that the caller can time the queries
+       alone, excluding input and decompression. */
+    streaming_query_report  //
+    streaming_query_from_sequences(std::vector<std::string> const& sequences,
+                                   bool batched = false) const;
+
     struct iterator {
         iterator(dictionary const* ptr, const uint64_t begin_kmer_id, const uint64_t end_kmer_id) {
             m_it = ptr->m_spss.at(begin_kmer_id, end_kmer_id);

@@ -138,6 +138,103 @@ streaming_query_report streaming_query_from_fasta_file(Dict const* dict, std::is
     return streaming_query_from_fasta_file<Dict, Query>(dict, is);
 }
 
+/* Parses the whole query file in memory, one string per record: the sequence
+   line of each FASTQ or single-line FASTA record, and, with `multiline`, the
+   concatenation of the lines between empty lines -- exactly the character
+   stream that streaming_query_from_file feeds to the queries. Used to time
+   the queries alone, excluding input and decompression. */
+inline std::vector<std::string> load_query_sequences(std::string const& filename,
+                                                     bool multiline)  //
+{
+    std::ifstream is(filename.c_str());
+    if (!is.good()) throw std::runtime_error("error in opening the file '" + filename + "'");
+
+    const bool fasta = util::ends_with(filename, ".fa.gz") or
+                       util::ends_with(filename, ".fasta.gz") or
+                       util::ends_with(filename, ".fa") or util::ends_with(filename, ".fasta");
+    const bool fastq = util::ends_with(filename, ".fq.gz") or
+                       util::ends_with(filename, ".fastq.gz") or
+                       util::ends_with(filename, ".fq") or util::ends_with(filename, ".fastq");
+    if (!fasta and !fastq) throw std::runtime_error("unsupported query file format");
+
+    std::vector<std::string> sequences;
+    auto parse = [&](std::istream& stream) {
+        std::string line;
+        if (fastq) {
+            /* We assume the file is well-formed, i.e., there are exactly 4 lines per read. */
+            while (!stream.eof()) {
+                std::getline(stream, line);  // skip first header line
+                std::getline(stream, line);
+                if (!line.empty()) sequences.push_back(line);
+                std::getline(stream, line);  // skip '+'
+                std::getline(stream, line);  // skip score
+            }
+        } else if (multiline) {
+            std::string seq;
+            while (std::getline(stream, line)) {
+                if (line.empty()) {
+                    if (!seq.empty()) {
+                        sequences.push_back(std::move(seq));
+                        seq.clear();
+                    }
+                    continue;
+                }
+                seq += line;
+            }
+            if (!seq.empty()) sequences.push_back(std::move(seq));
+        } else {
+            while (!stream.eof()) {
+                std::getline(stream, line);  // skip first header line
+                std::getline(stream, line);
+                if (!line.empty()) sequences.push_back(line);
+            }
+        }
+    };
+
+    if (util::ends_with(filename, ".gz")) {
+        zip_istream zis(is);
+        parse(zis);
+    } else {
+        parse(is);
+    }
+    is.close();
+    return sequences;
+}
+
+template <typename Dict, typename Query>
+streaming_query_report streaming_query_from_sequences_impl(
+    Dict const* dict, std::vector<std::string> const& sequences)  //
+{
+    streaming_query_report report;
+    const uint64_t k = dict->k();
+    Query query(dict);
+    for (auto const& seq : sequences) {
+        query.reset();
+        if (seq.size() < k) continue;
+        const uint64_t num_kmers = seq.size() - k + 1;
+        report.num_kmers += num_kmers;
+        if constexpr (Query::is_batched) {
+            query.enqueue_sequence(seq.data(), seq.size());
+        } else {
+            for (uint64_t i = 0; i != num_kmers; ++i) {
+                char const* kmer = seq.data() + i;
+                query.lookup(kmer);
+            }
+        }
+    }
+    if constexpr (Query::is_batched) query.flush();
+    report.num_searches = query.num_searches();
+    report.num_extensions = query.num_extensions();
+    report.num_skipped_singleton_lookups = query.num_skipped_singleton_lookups();
+    report.num_bucket_cache_hits = query.num_bucket_cache_hits();
+    report.num_positive_kmers = query.num_positive_lookups();
+    report.num_negative_kmers = query.num_negative_lookups();
+    report.num_invalid_kmers = query.num_invalid_lookups();
+    assert(report.num_kmers ==
+           report.num_positive_kmers + report.num_negative_kmers + report.num_invalid_kmers);
+    return report;
+}
+
 template <typename dictionary_type, typename query_type>
 streaming_query_report  //
 streaming_query_from_file_impl(dictionary_type const* dict, std::string const& filename,
@@ -204,6 +301,21 @@ dictionary<Kmer, Offsets>::streaming_query_from_file(std::string const& filename
     }
     return streaming_query_from_file_impl<dictionary_type, streaming_query<dictionary_type>>(
         this, filename, multiline, async_io);
+}
+
+template <typename Kmer, typename Offsets>
+streaming_query_report  //
+dictionary<Kmer, Offsets>::streaming_query_from_sequences(
+    std::vector<std::string> const& sequences, bool batched) const  //
+{
+    using dictionary_type = dictionary<Kmer, Offsets>;
+    if (batched) {
+        return streaming_query_from_sequences_impl<dictionary_type,
+                                                   streaming_query_batched<dictionary_type>>(
+            this, sequences);
+    }
+    return streaming_query_from_sequences_impl<dictionary_type, streaming_query<dictionary_type>>(
+        this, sequences);
 }
 
 }  // namespace sshash

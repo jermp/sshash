@@ -23,6 +23,10 @@ int query(int argc, char** argv) {
                "Read and decompress the query file with a background thread, overlapping input "
                "with the queries.",
                "--async-io", false, true);
+    parser.add("in_memory",
+               "Load and decompress the whole query file in memory before the queries start, so "
+               "that the reported time excludes all input and decompression overhead.",
+               "--in-memory", false, true);
     parser.add("hugepages",
                "Advise the kernel to back the index with huge pages (Linux only), removing most "
                "TLB misses of large indexes.",
@@ -38,7 +42,12 @@ int query(int argc, char** argv) {
     bool verbose = parser.get<bool>("verbose");
     bool multiline = parser.get<bool>("multiline");
     bool async_io = parser.get<bool>("async_io");
+    bool in_memory = parser.get<bool>("in_memory");
     bool batched = parser.get<bool>("batched");
+    if (in_memory and async_io) {
+        std::cout << "==> Warning: option 'async-io' has no effect with 'in-memory'." << std::endl;
+        async_io = false;
+    }
     bool hugepages = parser.get<bool>("hugepages");
 
     dictionary_type dict;
@@ -51,11 +60,25 @@ int query(int argc, char** argv) {
                   << " bytes advised for background collapse" << std::endl;
     }
 
-    essentials::logger("performing queries from file '" + query_filename + "'...");
     essentials::timer<std::chrono::high_resolution_clock, std::chrono::milliseconds> t;
-    t.start();
-    auto report = dict.streaming_query_from_file(query_filename, multiline, batched, async_io);
-    t.stop();
+    streaming_query_report report;
+    if (in_memory) {
+        essentials::logger("loading query file '" + query_filename + "' in memory...");
+        auto sequences = load_query_sequences(query_filename, multiline);
+        uint64_t num_chars = 0;
+        for (auto const& seq : sequences) num_chars += seq.size();
+        std::cout << "loaded " << sequences.size() << " sequences (" << num_chars
+                  << " characters); timing the queries alone" << std::endl;
+        essentials::logger("performing queries from memory...");
+        t.start();
+        report = dict.streaming_query_from_sequences(sequences, batched);
+        t.stop();
+    } else {
+        essentials::logger("performing queries from file '" + query_filename + "'...");
+        t.start();
+        report = dict.streaming_query_from_file(query_filename, multiline, batched, async_io);
+        t.stop();
+    }
     essentials::logger("DONE");
 
     essentials::json_lines query_stats;
