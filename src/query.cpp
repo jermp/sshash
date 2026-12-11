@@ -138,13 +138,16 @@ streaming_query_report streaming_query_from_fasta_file(Dict const* dict, std::is
     return streaming_query_from_fasta_file<Dict, Query>(dict, is);
 }
 
-/* Parses the whole query file in memory, one string per record: the sequence
+/* Parses the query file in memory, one string per record: the sequence
    line of each FASTQ or single-line FASTA record, and, with `multiline`, the
    concatenation of the lines between empty lines -- exactly the character
    stream that streaming_query_from_file feeds to the queries. Used to time
-   the queries alone, excluding input and decompression. */
-inline std::vector<std::string> load_query_sequences(std::string const& filename,
-                                                     bool multiline)  //
+   the queries alone, excluding input and decompression. At most the first
+   `max_reads` records are loaded (all of them if the file has fewer),
+   bounding the space taken by large files. */
+inline std::vector<std::string> load_query_sequences(
+    std::string const& filename, bool multiline,
+    uint64_t max_reads = std::numeric_limits<uint64_t>::max())  //
 {
     std::ifstream is(filename.c_str());
     if (!is.good()) throw std::runtime_error("error in opening the file '" + filename + "'");
@@ -160,33 +163,37 @@ inline std::vector<std::string> load_query_sequences(std::string const& filename
     std::vector<std::string> sequences;
     auto parse = [&](std::istream& stream) {
         std::string line;
+        uint64_t num_reads = 0;
         if (fastq) {
             /* We assume the file is well-formed, i.e., there are exactly 4 lines per read. */
-            while (!stream.eof()) {
+            while (!stream.eof() and num_reads != max_reads) {
                 std::getline(stream, line);  // skip first header line
                 std::getline(stream, line);
                 if (!line.empty()) sequences.push_back(line);
                 std::getline(stream, line);  // skip '+'
                 std::getline(stream, line);  // skip score
+                ++num_reads;
             }
         } else if (multiline) {
             std::string seq;
-            while (std::getline(stream, line)) {
+            while (num_reads != max_reads and std::getline(stream, line)) {
                 if (line.empty()) {
                     if (!seq.empty()) {
                         sequences.push_back(std::move(seq));
                         seq.clear();
+                        ++num_reads;
                     }
                     continue;
                 }
                 seq += line;
             }
-            if (!seq.empty()) sequences.push_back(std::move(seq));
+            if (!seq.empty() and num_reads != max_reads) sequences.push_back(std::move(seq));
         } else {
-            while (!stream.eof()) {
+            while (!stream.eof() and num_reads != max_reads) {
                 std::getline(stream, line);  // skip first header line
                 std::getline(stream, line);
                 if (!line.empty()) sequences.push_back(line);
+                ++num_reads;
             }
         }
     };

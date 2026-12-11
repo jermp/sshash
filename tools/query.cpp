@@ -27,6 +27,11 @@ int query(int argc, char** argv) {
                "Load and decompress the whole query file in memory before the queries start, so "
                "that the reported time excludes all input and decompression overhead.",
                "--in-memory", false, true);
+    parser.add("max_reads",
+               "Query only the first X reads of the file (all of them if the file has fewer), "
+               "bounding the space taken by 'in-memory' on large files. "
+               "Only valid with 'in-memory' (default: all reads).",
+               "--max-reads", false, false);
     parser.add("hugepages",
                "Advise the kernel to back the index with huge pages (Linux only), removing most "
                "TLB misses of large indexes.",
@@ -48,6 +53,14 @@ int query(int argc, char** argv) {
         std::cout << "==> Warning: option 'async-io' has no effect with 'in-memory'." << std::endl;
         async_io = false;
     }
+    uint64_t max_reads = std::numeric_limits<uint64_t>::max();
+    if (parser.parsed("max_reads")) {
+        max_reads = parser.get<uint64_t>("max_reads");
+        if (!in_memory) {
+            std::cout << "==> Warning: option 'max-reads' is only valid with 'in-memory'."
+                      << std::endl;
+        }
+    }
     bool hugepages = parser.get<bool>("hugepages");
 
     dictionary_type dict;
@@ -64,7 +77,7 @@ int query(int argc, char** argv) {
     streaming_query_report report;
     if (in_memory) {
         essentials::logger("loading query file '" + query_filename + "' in memory...");
-        auto sequences = load_query_sequences(query_filename, multiline);
+        auto sequences = load_query_sequences(query_filename, multiline, max_reads);
         uint64_t num_chars = 0;
         for (auto const& seq : sequences) num_chars += seq.size();
         std::cout << "loaded " << sequences.size() << " sequences (" << num_chars
