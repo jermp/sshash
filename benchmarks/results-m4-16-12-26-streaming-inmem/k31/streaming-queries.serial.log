@@ -1,0 +1,270 @@
+./sshash query -i /Users/jermp/sshash-indexes-phastr/cod.k31.sshash -q /Users/jermp/queries/SRR12858649.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:10: loading query file '/Users/jermp/queries/SRR12858649.fastq.gz' in memory...
+loaded 1000000 sequences (110000000 characters); timing the queries alone
+2026-12-16 17:33:11: performing queries from memory...
+2026-12-16 17:33:12: DONE
+==== query report:
+num_kmers = 80000000
+num_positive_kmers = 65049237 (81.3115%)
+num_negative_kmers = 14950763 (18.6885%)
+num_invalid_kmers = 0 (0%)
+num_searches = 3133582/65049237 (4.81725%)
+num_extensions = 61915655/65049237 (95.1828%)
+num_skipped_singleton_lookups = 94982
+num_bucket_cache_hits = 3347329
+elapsed = 1.297 sec / 0.0216167 min / 16.2125 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/cod.k31.sshash -q /Users/jermp/queries/SRR12858649.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:12: loading query file '/Users/jermp/queries/SRR12858649.fastq.gz' in memory...
+loaded 1000000 sequences (110000000 characters); timing the queries alone
+2026-12-16 17:33:13: performing queries from memory...
+2026-12-16 17:33:14: DONE
+==== query report:
+num_kmers = 80000000
+num_positive_kmers = 65049237 (81.3115%)
+num_negative_kmers = 14950763 (18.6885%)
+num_invalid_kmers = 0 (0%)
+num_searches = 3133582/65049237 (4.81725%)
+num_extensions = 61915655/65049237 (95.1828%)
+num_skipped_singleton_lookups = 94982
+num_bucket_cache_hits = 3347329
+elapsed = 1.295 sec / 0.0215833 min / 16.1875 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/cod.k31.sshash -q /Users/jermp/queries/SRR12858649.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:14: loading query file '/Users/jermp/queries/SRR12858649.fastq.gz' in memory...
+loaded 1000000 sequences (110000000 characters); timing the queries alone
+2026-12-16 17:33:15: performing queries from memory...
+2026-12-16 17:33:16: DONE
+==== query report:
+num_kmers = 80000000
+num_positive_kmers = 65049237 (81.3115%)
+num_negative_kmers = 14950763 (18.6885%)
+num_invalid_kmers = 0 (0%)
+num_searches = 3133582/65049237 (4.81725%)
+num_extensions = 61915655/65049237 (95.1828%)
+num_skipped_singleton_lookups = 94982
+num_bucket_cache_hits = 3347329
+elapsed = 1.295 sec / 0.0215833 min / 16.1875 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/kestrel.k31.sshash -q /Users/jermp/queries/SRR11449743_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:22: loading query file '/Users/jermp/queries/SRR11449743_1.fastq.gz' in memory...
+loaded 1000000 sequences (125000000 characters); timing the queries alone
+2026-12-16 17:33:22: performing queries from memory...
+2026-12-16 17:33:25: DONE
+==== query report:
+num_kmers = 95000000
+num_positive_kmers = 71849418 (75.631%)
+num_negative_kmers = 23149015 (24.3674%)
+num_invalid_kmers = 1567 (0.00164947%)
+num_searches = 1713963/71849418 (2.38549%)
+num_extensions = 70135455/71849418 (97.6145%)
+num_skipped_singleton_lookups = 135612
+num_bucket_cache_hits = 4690371
+elapsed = 2.511 sec / 0.04185 min / 26.4316 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/kestrel.k31.sshash -q /Users/jermp/queries/SRR11449743_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:25: loading query file '/Users/jermp/queries/SRR11449743_1.fastq.gz' in memory...
+loaded 1000000 sequences (125000000 characters); timing the queries alone
+2026-12-16 17:33:26: performing queries from memory...
+2026-12-16 17:33:29: DONE
+==== query report:
+num_kmers = 95000000
+num_positive_kmers = 71849418 (75.631%)
+num_negative_kmers = 23149015 (24.3674%)
+num_invalid_kmers = 1567 (0.00164947%)
+num_searches = 1713963/71849418 (2.38549%)
+num_extensions = 70135455/71849418 (97.6145%)
+num_skipped_singleton_lookups = 135612
+num_bucket_cache_hits = 4690371
+elapsed = 2.509 sec / 0.0418167 min / 26.4105 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/kestrel.k31.sshash -q /Users/jermp/queries/SRR11449743_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:29: loading query file '/Users/jermp/queries/SRR11449743_1.fastq.gz' in memory...
+loaded 1000000 sequences (125000000 characters); timing the queries alone
+2026-12-16 17:33:30: performing queries from memory...
+2026-12-16 17:33:32: DONE
+==== query report:
+num_kmers = 95000000
+num_positive_kmers = 71849418 (75.631%)
+num_negative_kmers = 23149015 (24.3674%)
+num_invalid_kmers = 1567 (0.00164947%)
+num_searches = 1713963/71849418 (2.38549%)
+num_extensions = 70135455/71849418 (97.6145%)
+num_skipped_singleton_lookups = 135612
+num_bucket_cache_hits = 4690371
+elapsed = 2.515 sec / 0.0419167 min / 26.4737 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/human.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:39: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:33:40: performing queries from memory...
+2026-12-16 17:33:42: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 42525651 (92.4471%)
+num_negative_kmers = 3434341 (7.46596%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 2956270/42525651 (6.95173%)
+num_extensions = 39569381/42525651 (93.0483%)
+num_skipped_singleton_lookups = 28332
+num_bucket_cache_hits = 736415
+elapsed = 2.044 sec / 0.0340667 min / 44.4348 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/human.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:42: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:33:43: performing queries from memory...
+2026-12-16 17:33:45: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 42525651 (92.4471%)
+num_negative_kmers = 3434341 (7.46596%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 2956270/42525651 (6.95173%)
+num_extensions = 39569381/42525651 (93.0483%)
+num_skipped_singleton_lookups = 28332
+num_bucket_cache_hits = 736415
+elapsed = 2.053 sec / 0.0342167 min / 44.6304 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/human.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:45: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:33:46: performing queries from memory...
+2026-12-16 17:33:48: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 42525651 (92.4471%)
+num_negative_kmers = 3434341 (7.46596%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 2956270/42525651 (6.95173%)
+num_extensions = 39569381/42525651 (93.0483%)
+num_skipped_singleton_lookups = 28332
+num_bucket_cache_hits = 736415
+elapsed = 2.045 sec / 0.0340833 min / 44.4565 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k31.sshash -q /Users/jermp/queries/ncbi-queries.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:54: loading query file '/Users/jermp/queries/ncbi-queries.fastq.gz' in memory...
+loaded 117672 sequences (17621816 characters); timing the queries alone
+2026-12-16 17:33:54: performing queries from memory...
+2026-12-16 17:33:54: DONE
+==== query report:
+num_kmers = 14092875
+num_positive_kmers = 13983775 (99.2258%)
+num_negative_kmers = 108161 (0.767487%)
+num_invalid_kmers = 939 (0.00666294%)
+num_searches = 590894/13983775 (4.22557%)
+num_extensions = 13392881/13983775 (95.7744%)
+num_skipped_singleton_lookups = 433
+num_bucket_cache_hits = 107455
+elapsed = 0.257 sec / 0.00428333 min / 18.2362 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k31.sshash -q /Users/jermp/queries/ncbi-queries.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:54: loading query file '/Users/jermp/queries/ncbi-queries.fastq.gz' in memory...
+loaded 117672 sequences (17621816 characters); timing the queries alone
+2026-12-16 17:33:54: performing queries from memory...
+2026-12-16 17:33:55: DONE
+==== query report:
+num_kmers = 14092875
+num_positive_kmers = 13983775 (99.2258%)
+num_negative_kmers = 108161 (0.767487%)
+num_invalid_kmers = 939 (0.00666294%)
+num_searches = 590894/13983775 (4.22557%)
+num_extensions = 13392881/13983775 (95.7744%)
+num_skipped_singleton_lookups = 433
+num_bucket_cache_hits = 107455
+elapsed = 0.251 sec / 0.00418333 min / 17.8104 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/ncbi-virus.k31.sshash -q /Users/jermp/queries/ncbi-queries.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:55: loading query file '/Users/jermp/queries/ncbi-queries.fastq.gz' in memory...
+loaded 117672 sequences (17621816 characters); timing the queries alone
+2026-12-16 17:33:55: performing queries from memory...
+2026-12-16 17:33:55: DONE
+==== query report:
+num_kmers = 14092875
+num_positive_kmers = 13983775 (99.2258%)
+num_negative_kmers = 108161 (0.767487%)
+num_invalid_kmers = 939 (0.00666294%)
+num_searches = 590894/13983775 (4.22557%)
+num_extensions = 13392881/13983775 (95.7744%)
+num_skipped_singleton_lookups = 433
+num_bucket_cache_hits = 107455
+elapsed = 0.25 sec / 0.00416667 min / 17.7395 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/se.k31.sshash -q /Users/jermp/queries/SRR27871075_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:33:56: loading query file '/Users/jermp/queries/SRR27871075_1.fastq.gz' in memory...
+loaded 1000000 sequences (131179302 characters); timing the queries alone
+2026-12-16 17:33:57: performing queries from memory...
+2026-12-16 17:34:10: DONE
+==== query report:
+num_kmers = 101179303
+num_positive_kmers = 97956253 (96.8145%)
+num_negative_kmers = 3221503 (3.18395%)
+num_invalid_kmers = 1547 (0.00152897%)
+num_searches = 28032443/97956253 (28.6173%)
+num_extensions = 69923810/97956253 (71.3827%)
+num_skipped_singleton_lookups = 11219
+num_bucket_cache_hits = 1017223
+elapsed = 12.765 sec / 0.21275 min / 126.162 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/se.k31.sshash -q /Users/jermp/queries/SRR27871075_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:34:10: loading query file '/Users/jermp/queries/SRR27871075_1.fastq.gz' in memory...
+loaded 1000000 sequences (131179302 characters); timing the queries alone
+2026-12-16 17:34:11: performing queries from memory...
+2026-12-16 17:34:24: DONE
+==== query report:
+num_kmers = 101179303
+num_positive_kmers = 97956253 (96.8145%)
+num_negative_kmers = 3221503 (3.18395%)
+num_invalid_kmers = 1547 (0.00152897%)
+num_searches = 28032443/97956253 (28.6173%)
+num_extensions = 69923810/97956253 (71.3827%)
+num_skipped_singleton_lookups = 11219
+num_bucket_cache_hits = 1017223
+elapsed = 12.759 sec / 0.21265 min / 126.103 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/se.k31.sshash -q /Users/jermp/queries/SRR27871075_1.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:34:24: loading query file '/Users/jermp/queries/SRR27871075_1.fastq.gz' in memory...
+loaded 1000000 sequences (131179302 characters); timing the queries alone
+2026-12-16 17:34:25: performing queries from memory...
+2026-12-16 17:34:38: DONE
+==== query report:
+num_kmers = 101179303
+num_positive_kmers = 97956253 (96.8145%)
+num_negative_kmers = 3221503 (3.18395%)
+num_invalid_kmers = 1547 (0.00152897%)
+num_searches = 28032443/97956253 (28.6173%)
+num_extensions = 69923810/97956253 (71.3827%)
+num_skipped_singleton_lookups = 11219
+num_bucket_cache_hits = 1017223
+elapsed = 12.76 sec / 0.212667 min / 126.113 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/hprc.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:35:02: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:35:03: performing queries from memory...
+2026-12-16 17:35:06: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 43922914 (95.4846%)
+num_negative_kmers = 2037078 (4.42843%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 4007526/43922914 (9.124%)
+num_extensions = 39915388/43922914 (90.876%)
+num_skipped_singleton_lookups = 13645
+num_bucket_cache_hits = 444327
+elapsed = 2.694 sec / 0.0449 min / 58.5652 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/hprc.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:35:07: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:35:07: performing queries from memory...
+2026-12-16 17:35:10: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 43922914 (95.4846%)
+num_negative_kmers = 2037078 (4.42843%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 4007526/43922914 (9.124%)
+num_extensions = 39915388/43922914 (90.876%)
+num_skipped_singleton_lookups = 13645
+num_bucket_cache_hits = 444327
+elapsed = 2.696 sec / 0.0449333 min / 58.6087 ns/kmer
+./sshash query -i /Users/jermp/sshash-indexes-phastr/hprc.k31.sshash -q /Users/jermp/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 
+2026-12-16 17:35:11: loading query file '/Users/jermp/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-16 17:35:11: performing queries from memory...
+2026-12-16 17:35:14: DONE
+==== query report:
+num_kmers = 46000000
+num_positive_kmers = 43922914 (95.4846%)
+num_negative_kmers = 2037078 (4.42843%)
+num_invalid_kmers = 40008 (0.0869739%)
+num_searches = 4007526/43922914 (9.124%)
+num_extensions = 39915388/43922914 (90.876%)
+num_skipped_singleton_lookups = 13645
+num_bucket_cache_hits = 444327
+elapsed = 2.701 sec / 0.0450167 min / 58.7174 ns/kmer
