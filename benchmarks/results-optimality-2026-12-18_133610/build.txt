@@ -1,0 +1,120 @@
+-- SSHash uses a maximum kmer length of 31
+-- SSHash maps {'A','a'}->0, {'C','c'}->1, {'T','t'}->2, and {'G','g'}->3
+-- Build type: Release
+-- Conda build: FALSE
+-- Installation prefix: /usr/local
+-- Compiling for processor: x86_64
+-- Compiling with flags: -mbmi2 -mavx2 -march=native -O3 -ggdb -Wall -Wextra -Werror -Wno-missing-braces -Wno-unknown-attributes -Wno-unused-function -pthread
+-- Build executables: ON
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/gpibiri/sshash/build
+[ 25%] Built target sshash_static
+[ 33%] Built target test_minimizer
+[ 40%] Built target test_alphabet
+[ 48%] Built target test_heavy_buckets
+[ 55%] Built target sshash
+[ 62%] Built target test_malformed_input
+[ 74%] Built target test_encoded_boundaries
+[ 77%] Built target test_encoded_endpoints
+[ 85%] Built target test_merge_fan_in
+[100%] Built target check
+[100%] Built target test_protein_lookup
+-- SSHash uses a maximum kmer length of 63
+-- SSHash maps {'A','a'}->0, {'C','c'}->1, {'T','t'}->2, and {'G','g'}->3
+-- Build type: Release
+-- Conda build: FALSE
+-- Installation prefix: /usr/local
+-- Compiling for processor: x86_64
+-- Compiling with flags: -mbmi2 -mavx2 -march=native -O3 -ggdb -Wall -Wextra -Werror -Wno-missing-braces -Wno-unknown-attributes -Wno-unused-function -pthread
+-- Build executables: ON
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/gpibiri/sshash/build
+[  7%] Building CXX object CMakeFiles/sshash_static.dir/external/gz/zip_stream.cpp.o
+[  7%] Building CXX object CMakeFiles/sshash_static.dir/external/cityhash/cityhash.cpp.o
+[ 11%] Building CXX object CMakeFiles/sshash_static.dir/src/query.cpp.o
+[ 14%] Building CXX object CMakeFiles/sshash_static.dir/src/builder/build.cpp.o
+[ 18%] Building CXX object CMakeFiles/sshash_static.dir/src/dictionary.cpp.o
+[ 22%] Building CXX object CMakeFiles/sshash_static.dir/src/info.cpp.o
+[ 25%] Linking CXX static library libsshash_static.a
+[ 25%] Built target sshash_static
+[ 29%] Building CXX object CMakeFiles/test_encoded_endpoints.dir/test/test_encoded_endpoints.cpp.o
+[ 33%] Building CXX object CMakeFiles/test_minimizer.dir/test/test_minimizer.cpp.o
+[ 37%] Building CXX object CMakeFiles/sshash.dir/tools/sshash.cpp.o
+[ 40%] Building CXX object CMakeFiles/check.dir/test/check.cpp.o
+[ 44%] Building CXX object CMakeFiles/test_alphabet.dir/test/test_alphabet.cpp.o
+[ 48%] Building CXX object CMakeFiles/test_merge_fan_in.dir/test/test_merge_fan_in.cpp.o
+[ 59%] Building CXX object CMakeFiles/test_malformed_input.dir/test/test_malformed_input.cpp.o
+[ 59%] Building CXX object CMakeFiles/test_heavy_buckets.dir/test/test_heavy_buckets.cpp.o
+[ 59%] Building CXX object CMakeFiles/test_encoded_boundaries.dir/test/test_encoded_boundaries.cpp.o
+[ 62%] Building CXX object CMakeFiles/test_protein_lookup.dir/test/test_protein_lookup.cpp.o
+[ 66%] Linking CXX executable test_encoded_endpoints
+[ 66%] Built target test_encoded_endpoints
+[ 70%] Linking CXX executable test_alphabet
+[ 70%] Built target test_alphabet
+[ 74%] Linking CXX executable check
+[ 74%] Built target check
+[ 77%] Linking CXX executable test_minimizer
+[ 77%] Built target test_minimizer
+[ 81%] Linking CXX executable test_malformed_input
+[ 81%] Built target test_malformed_input
+[ 85%] Linking CXX executable test_encoded_boundaries
+[ 85%] Built target test_encoded_boundaries
+[ 88%] Linking CXX executable test_merge_fan_in
+[ 88%] Built target test_merge_fan_in
+[ 92%] Linking CXX executable test_heavy_buckets
+[ 92%] Built target test_heavy_buckets
+[ 96%] Linking CXX executable sshash
+[ 96%] Built target sshash
+[100%] Linking CXX executable test_protein_lookup
+[100%] Built target test_protein_lookup
+-- SSHash uses a maximum kmer length of 31
+-- SSHash maps {'A','a'}->0, {'C','c'}->1, {'T','t'}->2, and {'G','g'}->3
+-- Build type: Release
+-- Conda build: FALSE
+-- Installation prefix: /usr/local
+-- Compiling for processor: x86_64
+-- Compiling with flags: -mbmi2 -mavx2 -march=native -O3 -ggdb -Wall -Wextra -Werror -Wno-missing-braces -Wno-unknown-attributes -Wno-unused-function -pthread
+-- Build executables: ON
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/gpibiri/sshash/build
+[  3%] Building CXX object CMakeFiles/sshash_static.dir/external/cityhash/cityhash.cpp.o
+[  7%] Building CXX object CMakeFiles/sshash_static.dir/external/gz/zip_stream.cpp.o
+[ 11%] Building CXX object CMakeFiles/sshash_static.dir/src/dictionary.cpp.o
+[ 14%] Building CXX object CMakeFiles/sshash_static.dir/src/builder/build.cpp.o
+[ 18%] Building CXX object CMakeFiles/sshash_static.dir/src/query.cpp.o
+[ 22%] Building CXX object CMakeFiles/sshash_static.dir/src/info.cpp.o
+[ 25%] Linking CXX static library libsshash_static.a
+[ 25%] Built target sshash_static
+[ 29%] Building CXX object CMakeFiles/sshash.dir/tools/sshash.cpp.o
+[ 33%] Building CXX object CMakeFiles/test_minimizer.dir/test/test_minimizer.cpp.o
+[ 37%] Building CXX object CMakeFiles/test_heavy_buckets.dir/test/test_heavy_buckets.cpp.o
+[ 40%] Building CXX object CMakeFiles/test_merge_fan_in.dir/test/test_merge_fan_in.cpp.o
+[ 51%] Building CXX object CMakeFiles/test_alphabet.dir/test/test_alphabet.cpp.o
+[ 51%] Building CXX object CMakeFiles/test_encoded_boundaries.dir/test/test_encoded_boundaries.cpp.o
+[ 51%] Building CXX object CMakeFiles/test_malformed_input.dir/test/test_malformed_input.cpp.o
+[ 59%] Building CXX object CMakeFiles/test_protein_lookup.dir/test/test_protein_lookup.cpp.o
+[ 59%] Building CXX object CMakeFiles/test_encoded_endpoints.dir/test/test_encoded_endpoints.cpp.o
+[ 62%] Building CXX object CMakeFiles/check.dir/test/check.cpp.o
+[ 66%] Linking CXX executable test_encoded_endpoints
+[ 66%] Built target test_encoded_endpoints
+[ 70%] Linking CXX executable test_alphabet
+[ 70%] Built target test_alphabet
+[ 74%] Linking CXX executable check
+[ 74%] Built target check
+[ 77%] Linking CXX executable test_minimizer
+[ 77%] Built target test_minimizer
+[ 81%] Linking CXX executable test_malformed_input
+[ 81%] Built target test_malformed_input
+[ 85%] Linking CXX executable test_encoded_boundaries
+[ 85%] Built target test_encoded_boundaries
+[ 88%] Linking CXX executable test_merge_fan_in
+[ 88%] Built target test_merge_fan_in
+[ 92%] Linking CXX executable test_heavy_buckets
+[ 92%] Built target test_heavy_buckets
+[ 96%] Linking CXX executable sshash
+[100%] Linking CXX executable test_protein_lookup
+[100%] Built target sshash
+[100%] Built target test_protein_lookup

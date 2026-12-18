@@ -1,0 +1,11 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k31.sshash --hugepages 
+huge pages: 1098907648 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 532.209
+positive lookup, batched (avg_nanosec_per_kmer) = 184.398
+positive batched lookups: results identical to one-at-a-time on 1000000 kmers
+negative lookup (avg_nanosec_per_kmer) 330.041
+negative lookup, batched (avg_nanosec_per_kmer) = 84.8787
+negative batched lookups: results identical to one-at-a-time on 1000000 kmers
+access (avg_nanosec_per_kmer) = 328.628
+iterator (avg_nanosec_per_kmer) = 0.886658
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k31.sshash", "k": "31", "m": "21", "positive lookup (avg_nanosec_per_kmer)": "532.208946", "positive lookup, batched (avg_nanosec_per_kmer)": "184.398064", "negative lookup (avg_nanosec_per_kmer)": "330.041292", "negative lookup, batched (avg_nanosec_per_kmer)": "84.878695", "access (avg_nanosec_per_kmer)": "328.627846", "iterator (avg_nanosec_per_kmer)": "0.886658"}

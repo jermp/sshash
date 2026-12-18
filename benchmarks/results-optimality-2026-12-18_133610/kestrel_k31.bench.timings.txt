@@ -1,0 +1,35 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k31.sshash --hugepages 
+huge pages: 1042284544 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 368.117
+positive lookup, batched (avg_nanosec_per_kmer) = 158.513
+positive batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 450998592 (17.8095%), steps = 4999680
+  walk: start (MPHF group) = 195230591 (7.70947%), steps = 267390
+  walk: codeword prefetch = 115495934 (4.56083%), steps = 5000000
+  walk: codeword = 138565109 (5.47181%), steps = 5000000
+  walk: bucket decode = 15374987 (0.607144%), steps = 155855
+  walk: verify = 339135384 (13.3921%), steps = 5000000
+  walk: endpoints hint = 118241465 (4.66924%), steps = 5000000
+  walk: locate = 276919594 (10.9353%), steps = 5000000
+  heavy walk stages = 2535372 (0.100119%), steps = 27780
+  sweep overhead = 879849724 (34.7444%), steps = 0
+  total accounted cycles = 2532346752
+negative lookup (avg_nanosec_per_kmer) 319.957
+negative lookup, batched (avg_nanosec_per_kmer) = 106.336
+negative batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 531592040 (31.2929%), steps = 4999680
+  walk: start (MPHF group) = 199273643 (11.7305%), steps = 222415
+  walk: codeword prefetch = 113352926 (6.67268%), steps = 5000000
+  walk: codeword = 137996104 (8.12333%), steps = 5000000
+  walk: bucket decode = 3723344 (0.21918%), steps = 55170
+  walk: verify = 139128258 (8.18998%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 31432 (0.00185029%), steps = 200
+  sweep overhead = 573664592 (33.7696%), steps = 0
+  total accounted cycles = 1698762339
+access (avg_nanosec_per_kmer) = 261.065
+iterator (avg_nanosec_per_kmer) = 0.778866
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k31.sshash", "k": "31", "m": "20", "positive lookup (avg_nanosec_per_kmer)": "368.117109", "positive lookup, batched (avg_nanosec_per_kmer)": "158.513072", "negative lookup (avg_nanosec_per_kmer)": "319.956648", "negative lookup, batched (avg_nanosec_per_kmer)": "106.335664", "access (avg_nanosec_per_kmer)": "261.064969", "iterator (avg_nanosec_per_kmer)": "0.778866"}

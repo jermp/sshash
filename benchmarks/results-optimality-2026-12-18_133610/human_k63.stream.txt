@@ -1,0 +1,17 @@
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash -q /mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 --batched --hugepages 
+huge pages: 1623195648 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-18 13:41:18: loading query file '/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-18 13:41:18: performing queries from memory...
+2026-12-18 13:41:19: DONE
+==== query report:
+num_kmers = 14000000
+num_positive_kmers = 12069763 (86.2126%)
+num_negative_kmers = 1897055 (13.5504%)
+num_invalid_kmers = 33182 (0.237014%)
+num_searches = 993311/12069763 (8.22975%)
+num_extensions = 11076452/12069763 (91.7703%)
+num_skipped_singleton_lookups = 0
+num_bucket_cache_hits = 804322
+elapsed = 0.541 sec / 0.00901667 min / 38.6429 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "14000000", "num_positive_kmers": "12069763", "num_negative_kmers": "1897055", "num_invalid_kmers": "33182", "num_searches": "993311", "num_extensions": "11076452", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "804322", "elapsed_millisec": "541"}

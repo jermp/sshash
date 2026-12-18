@@ -1,0 +1,11 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 476.569
+positive lookup, batched (avg_nanosec_per_kmer) = 172.947
+positive batched lookups: results identical to one-at-a-time on 1000000 kmers
+negative lookup (avg_nanosec_per_kmer) 391.342
+negative lookup, batched (avg_nanosec_per_kmer) = 106.297
+negative batched lookups: results identical to one-at-a-time on 1000000 kmers
+access (avg_nanosec_per_kmer) = 261.173
+iterator (avg_nanosec_per_kmer) = 2.52446
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash", "k": "63", "m": "23", "positive lookup (avg_nanosec_per_kmer)": "476.568854", "positive lookup, batched (avg_nanosec_per_kmer)": "172.947038", "negative lookup (avg_nanosec_per_kmer)": "391.341634", "negative lookup, batched (avg_nanosec_per_kmer)": "106.296848", "access (avg_nanosec_per_kmer)": "261.172885", "iterator (avg_nanosec_per_kmer)": "2.524459"}

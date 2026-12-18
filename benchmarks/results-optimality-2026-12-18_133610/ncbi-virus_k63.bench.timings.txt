@@ -1,0 +1,35 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 471.747
+positive lookup, batched (avg_nanosec_per_kmer) = 212.285
+positive batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 906020060 (26.7155%), steps = 4999680
+  walk: start (MPHF group) = 103902656 (3.06374%), steps = 302675
+  walk: codeword prefetch = 118824749 (3.50375%), steps = 5000000
+  walk: codeword = 169589773 (5.00064%), steps = 5000000
+  walk: bucket decode = 85346246 (2.51658%), steps = 1041865
+  walk: verify = 569953164 (16.806%), steps = 5000000
+  walk: endpoints hint = 126888023 (3.74151%), steps = 4999995
+  walk: locate = 377047332 (11.1179%), steps = 5000000
+  heavy walk stages = 282281 (0.00832353%), steps = 2895
+  sweep overhead = 933508821 (27.5261%), steps = 0
+  total accounted cycles = 3391363105
+negative lookup (avg_nanosec_per_kmer) 391.392
+negative lookup, batched (avg_nanosec_per_kmer) = 130.559
+negative batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 994099076 (47.6617%), steps = 4999680
+  walk: start (MPHF group) = 86449158 (4.14477%), steps = 222185
+  walk: codeword prefetch = 111278748 (5.33521%), steps = 5000000
+  walk: codeword = 144681351 (6.93669%), steps = 5000000
+  walk: bucket decode = 29056911 (1.39312%), steps = 446340
+  walk: verify = 160933289 (7.71588%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 15065 (0.000722285%), steps = 50
+  sweep overhead = 559227494 (26.8119%), steps = 0
+  total accounted cycles = 2085741092
+access (avg_nanosec_per_kmer) = 266.448
+iterator (avg_nanosec_per_kmer) = 2.5603
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash", "k": "63", "m": "23", "positive lookup (avg_nanosec_per_kmer)": "471.747046", "positive lookup, batched (avg_nanosec_per_kmer)": "212.285316", "negative lookup (avg_nanosec_per_kmer)": "391.392235", "negative lookup, batched (avg_nanosec_per_kmer)": "130.559218", "access (avg_nanosec_per_kmer)": "266.448326", "iterator (avg_nanosec_per_kmer)": "2.560300"}

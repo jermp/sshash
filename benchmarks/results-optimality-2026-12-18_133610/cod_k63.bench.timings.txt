@@ -1,0 +1,35 @@
+./sshash bench -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash --hugepages 
+huge pages: 283115520 bytes collapsed synchronously, 0 bytes advised for background collapse
+positive lookup (avg_nanosec_per_kmer) = 505.459
+positive lookup, batched (avg_nanosec_per_kmer) = 222.784
+positive batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 903468121 (25.3845%), steps = 4999680
+  walk: start (MPHF group) = 145700650 (4.09371%), steps = 276950
+  walk: codeword prefetch = 118745338 (3.33636%), steps = 5000000
+  walk: codeword = 170644861 (4.79456%), steps = 5000000
+  walk: bucket decode = 86478621 (2.42977%), steps = 673120
+  walk: verify = 746402638 (20.9715%), steps = 5000000
+  walk: endpoints hint = 126232538 (3.54672%), steps = 4999990
+  walk: locate = 260703985 (7.32493%), steps = 5000000
+  heavy walk stages = 53286444 (1.49718%), steps = 561090
+  sweep overhead = 947468358 (26.6208%), steps = 0
+  total accounted cycles = 3559131554
+negative lookup (avg_nanosec_per_kmer) 399.739
+negative lookup, batched (avg_nanosec_per_kmer) = 129.163
+negative batched lookups: results identical to one-at-a-time on 1000000 kmers
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 960680502 (46.5574%), steps = 4999680
+  walk: start (MPHF group) = 91543103 (4.43645%), steps = 227660
+  walk: codeword prefetch = 112023159 (5.42897%), steps = 5000000
+  walk: codeword = 142240033 (6.89337%), steps = 5000000
+  walk: bucket decode = 16917091 (0.819852%), steps = 214395
+  walk: verify = 158720055 (7.69204%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 344639 (0.0167022%), steps = 3110
+  sweep overhead = 580964090 (28.1552%), steps = 0
+  total accounted cycles = 2063432672
+access (avg_nanosec_per_kmer) = 270.696
+iterator (avg_nanosec_per_kmer) = 2.52498
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash", "k": "63", "m": "24", "positive lookup (avg_nanosec_per_kmer)": "505.459110", "positive lookup, batched (avg_nanosec_per_kmer)": "222.784410", "negative lookup (avg_nanosec_per_kmer)": "399.739496", "negative lookup, batched (avg_nanosec_per_kmer)": "129.162855", "access (avg_nanosec_per_kmer)": "270.695780", "iterator (avg_nanosec_per_kmer)": "2.524979"}

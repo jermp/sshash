@@ -1,0 +1,34 @@
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash -q /mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz --in-memory --max-reads 1000000 --batched --hugepages 
+huge pages: 5528092672 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-18 13:43:45: loading query file '/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz' in memory...
+loaded 1000000 sequences (76000000 characters); timing the queries alone
+2026-12-18 13:43:46: performing queries from memory...
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 22860227 (1.0332%), steps = 1000000
+  front end (validity + pack) = 178768002 (8.07965%), steps = 428
+  scan: other = 131110806 (5.92572%), steps = 1554348
+  extend (word LCP) = 87215850 (3.94183%), steps = 2255401
+  walk: start (MPHF group) = 46247967 (2.09024%), steps = 69836
+  walk: codeword other = 91928848 (4.15484%), steps = 2244656
+  walk: bucket decode = 44174744 (1.99653%), steps = 508476
+  walk: verify = 254271931 (11.4921%), steps = 1385429
+  walk: endpoints hint = 30611015 (1.3835%), steps = 1215398
+  walk: locate = 100519499 (4.54311%), steps = 1215398
+  sweep overhead = 483799849 (21.8659%), steps = 0
+  scan: iterator sync + hash = 572013847 (25.8529%), steps = 2368462
+  scan: memo resolve = 43897058 (1.98398%), steps = 983033
+  walk: codeword access = 25106322 (1.13471%), steps = 1122328
+  heavy walk stages = 100046437 (4.52172%), steps = 1058928
+  total accounted cycles = 2212572402
+2026-12-18 13:43:46: DONE
+==== query report:
+num_kmers = 14000000
+num_positive_kmers = 12901784 (92.1556%)
+num_negative_kmers = 1065034 (7.60739%)
+num_invalid_kmers = 33182 (0.237014%)
+num_searches = 1303428/12901784 (10.1027%)
+num_extensions = 11598356/12901784 (89.8973%)
+num_skipped_singleton_lookups = 0
+num_bucket_cache_hits = 426542
+elapsed = 0.699 sec / 0.01165 min / 49.9286 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "14000000", "num_positive_kmers": "12901784", "num_negative_kmers": "1065034", "num_invalid_kmers": "33182", "num_searches": "1303428", "num_extensions": "11598356", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "426542", "elapsed_millisec": "699"}

@@ -1,0 +1,672 @@
+--- cod_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 354.822
+positive lookup, batched (avg_nanosec_per_kmer) = 129.928
+negative lookup (avg_nanosec_per_kmer) 288.313
+negative lookup, batched (avg_nanosec_per_kmer) = 79.8665
+access (avg_nanosec_per_kmer) = 249.357
+iterator (avg_nanosec_per_kmer) = 0.803539
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k31.sshash", "k": "31", "m": "20", "positive lookup (avg_nanosec_per_kmer)": "354.822158", "positive lookup, batched (avg_nanosec_per_kmer)": "129.927997", "negative lookup (avg_nanosec_per_kmer)": "288.312986", "negative lookup, batched (avg_nanosec_per_kmer)": "79.866471", "access (avg_nanosec_per_kmer)": "249.356789", "iterator (avg_nanosec_per_kmer)": "0.803539"}
+--- cod_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 503.285
+positive lookup, batched (avg_nanosec_per_kmer) = 181.337
+negative lookup (avg_nanosec_per_kmer) 396.678
+negative lookup, batched (avg_nanosec_per_kmer) = 101.603
+access (avg_nanosec_per_kmer) = 265.508
+iterator (avg_nanosec_per_kmer) = 2.52203
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash", "k": "63", "m": "24", "positive lookup (avg_nanosec_per_kmer)": "503.284677", "positive lookup, batched (avg_nanosec_per_kmer)": "181.337348", "negative lookup (avg_nanosec_per_kmer)": "396.677607", "negative lookup, batched (avg_nanosec_per_kmer)": "101.603289", "access (avg_nanosec_per_kmer)": "265.508475", "iterator (avg_nanosec_per_kmer)": "2.522029"}
+--- hprc_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 560.649
+positive lookup, batched (avg_nanosec_per_kmer) = 179.105
+negative lookup (avg_nanosec_per_kmer) 359.682
+negative lookup, batched (avg_nanosec_per_kmer) = 91.257
+access (avg_nanosec_per_kmer) = 441.061
+iterator (avg_nanosec_per_kmer) = 0.824169
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k31.sshash", "k": "31", "m": "21", "positive lookup (avg_nanosec_per_kmer)": "560.648827", "positive lookup, batched (avg_nanosec_per_kmer)": "179.105236", "negative lookup (avg_nanosec_per_kmer)": "359.681866", "negative lookup, batched (avg_nanosec_per_kmer)": "91.257000", "access (avg_nanosec_per_kmer)": "441.061238", "iterator (avg_nanosec_per_kmer)": "0.824169"}
+--- hprc_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 816.291
+positive lookup, batched (avg_nanosec_per_kmer) = 257.312
+negative lookup (avg_nanosec_per_kmer) 503.733
+negative lookup, batched (avg_nanosec_per_kmer) = 130.767
+access (avg_nanosec_per_kmer) = 504.121
+iterator (avg_nanosec_per_kmer) = 2.62471
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash", "k": "63", "m": "31", "positive lookup (avg_nanosec_per_kmer)": "816.290593", "positive lookup, batched (avg_nanosec_per_kmer)": "257.311800", "negative lookup (avg_nanosec_per_kmer)": "503.733053", "negative lookup, batched (avg_nanosec_per_kmer)": "130.766945", "access (avg_nanosec_per_kmer)": "504.121459", "iterator (avg_nanosec_per_kmer)": "2.624709"}
+--- human_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 449.632
+positive lookup, batched (avg_nanosec_per_kmer) = 143.464
+negative lookup (avg_nanosec_per_kmer) 343.835
+negative lookup, batched (avg_nanosec_per_kmer) = 86.0403
+access (avg_nanosec_per_kmer) = 324.584
+iterator (avg_nanosec_per_kmer) = 0.804837
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k31.sshash", "k": "31", "m": "21", "positive lookup (avg_nanosec_per_kmer)": "449.632265", "positive lookup, batched (avg_nanosec_per_kmer)": "143.464404", "negative lookup (avg_nanosec_per_kmer)": "343.835369", "negative lookup, batched (avg_nanosec_per_kmer)": "86.040271", "access (avg_nanosec_per_kmer)": "324.583844", "iterator (avg_nanosec_per_kmer)": "0.804837"}
+--- human_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 577.764
+positive lookup, batched (avg_nanosec_per_kmer) = 193.804
+negative lookup (avg_nanosec_per_kmer) 455.005
+negative lookup, batched (avg_nanosec_per_kmer) = 110.788
+access (avg_nanosec_per_kmer) = 337.927
+iterator (avg_nanosec_per_kmer) = 2.53085
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash", "k": "63", "m": "25", "positive lookup (avg_nanosec_per_kmer)": "577.763550", "positive lookup, batched (avg_nanosec_per_kmer)": "193.804245", "negative lookup (avg_nanosec_per_kmer)": "455.004531", "negative lookup, batched (avg_nanosec_per_kmer)": "110.787776", "access (avg_nanosec_per_kmer)": "337.927150", "iterator (avg_nanosec_per_kmer)": "2.530854"}
+--- kestrel_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 365.368
+positive lookup, batched (avg_nanosec_per_kmer) = 118.562
+negative lookup (avg_nanosec_per_kmer) 327.072
+negative lookup, batched (avg_nanosec_per_kmer) = 80.9157
+access (avg_nanosec_per_kmer) = 261.796
+iterator (avg_nanosec_per_kmer) = 0.777897
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k31.sshash", "k": "31", "m": "20", "positive lookup (avg_nanosec_per_kmer)": "365.368246", "positive lookup, batched (avg_nanosec_per_kmer)": "118.562151", "negative lookup (avg_nanosec_per_kmer)": "327.072109", "negative lookup, batched (avg_nanosec_per_kmer)": "80.915655", "access (avg_nanosec_per_kmer)": "261.795745", "iterator (avg_nanosec_per_kmer)": "0.777897"}
+--- kestrel_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 472.947
+positive lookup, batched (avg_nanosec_per_kmer) = 148.706
+negative lookup (avg_nanosec_per_kmer) 416.135
+negative lookup, batched (avg_nanosec_per_kmer) = 103.702
+access (avg_nanosec_per_kmer) = 304.747
+iterator (avg_nanosec_per_kmer) = 2.50401
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash", "k": "63", "m": "24", "positive lookup (avg_nanosec_per_kmer)": "472.946633", "positive lookup, batched (avg_nanosec_per_kmer)": "148.706266", "negative lookup (avg_nanosec_per_kmer)": "416.135304", "negative lookup, batched (avg_nanosec_per_kmer)": "103.701793", "access (avg_nanosec_per_kmer)": "304.746690", "iterator (avg_nanosec_per_kmer)": "2.504010"}
+--- ncbi-virus_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 331.475
+positive lookup, batched (avg_nanosec_per_kmer) = 126.951
+negative lookup (avg_nanosec_per_kmer) 284.975
+negative lookup, batched (avg_nanosec_per_kmer) = 77.8141
+access (avg_nanosec_per_kmer) = 242.477
+iterator (avg_nanosec_per_kmer) = 0.814292
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k31.sshash", "k": "31", "m": "19", "positive lookup (avg_nanosec_per_kmer)": "331.475449", "positive lookup, batched (avg_nanosec_per_kmer)": "126.950557", "negative lookup (avg_nanosec_per_kmer)": "284.975392", "negative lookup, batched (avg_nanosec_per_kmer)": "77.814118", "access (avg_nanosec_per_kmer)": "242.476553", "iterator (avg_nanosec_per_kmer)": "0.814292"}
+--- ncbi-virus_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 476.569
+positive lookup, batched (avg_nanosec_per_kmer) = 172.947
+negative lookup (avg_nanosec_per_kmer) 391.342
+negative lookup, batched (avg_nanosec_per_kmer) = 106.297
+access (avg_nanosec_per_kmer) = 261.173
+iterator (avg_nanosec_per_kmer) = 2.52446
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash", "k": "63", "m": "23", "positive lookup (avg_nanosec_per_kmer)": "476.568854", "positive lookup, batched (avg_nanosec_per_kmer)": "172.947038", "negative lookup (avg_nanosec_per_kmer)": "391.341634", "negative lookup, batched (avg_nanosec_per_kmer)": "106.296848", "access (avg_nanosec_per_kmer)": "261.172885", "iterator (avg_nanosec_per_kmer)": "2.524459"}
+--- se_k31.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 532.209
+positive lookup, batched (avg_nanosec_per_kmer) = 184.398
+negative lookup (avg_nanosec_per_kmer) 330.041
+negative lookup, batched (avg_nanosec_per_kmer) = 84.8787
+access (avg_nanosec_per_kmer) = 328.628
+iterator (avg_nanosec_per_kmer) = 0.886658
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k31.sshash", "k": "31", "m": "21", "positive lookup (avg_nanosec_per_kmer)": "532.208946", "positive lookup, batched (avg_nanosec_per_kmer)": "184.398064", "negative lookup (avg_nanosec_per_kmer)": "330.041292", "negative lookup, batched (avg_nanosec_per_kmer)": "84.878695", "access (avg_nanosec_per_kmer)": "328.627846", "iterator (avg_nanosec_per_kmer)": "0.886658"}
+--- se_k63.bench.txt
+positive lookup (avg_nanosec_per_kmer) = 877.974
+positive lookup, batched (avg_nanosec_per_kmer) = 347.865
+negative lookup (avg_nanosec_per_kmer) 429.915
+negative lookup, batched (avg_nanosec_per_kmer) = 119.772
+access (avg_nanosec_per_kmer) = 369.989
+iterator (avg_nanosec_per_kmer) = 2.5795
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash", "k": "63", "m": "31", "positive lookup (avg_nanosec_per_kmer)": "877.973712", "positive lookup, batched (avg_nanosec_per_kmer)": "347.864518", "negative lookup (avg_nanosec_per_kmer)": "429.914919", "negative lookup, batched (avg_nanosec_per_kmer)": "119.772272", "access (avg_nanosec_per_kmer)": "369.988560", "iterator (avg_nanosec_per_kmer)": "2.579500"}
+--- cod_k31.stream.txt
+num_kmers = 80000000
+num_positive_kmers = 65049237 (81.3115%)
+elapsed = 0.984 sec / 0.0164 min / 12.3 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR12858649.fastq.gz", "num_kmers": "80000000", "num_positive_kmers": "65049237", "num_negative_kmers": "14950763", "num_invalid_kmers": "0", "num_searches": "3133582", "num_extensions": "61915655", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "4234901", "elapsed_millisec": "984"}
+--- cod_k63.stream.txt
+num_kmers = 48000000
+num_positive_kmers = 32857474 (68.4531%)
+elapsed = 1.176 sec / 0.0196 min / 24.5 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/cod.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR12858649.fastq.gz", "num_kmers": "48000000", "num_positive_kmers": "32857474", "num_negative_kmers": "15142526", "num_invalid_kmers": "0", "num_searches": "1086773", "num_extensions": "31770701", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "6684354", "elapsed_millisec": "1176"}
+--- hprc_k31.stream.txt
+num_kmers = 46000000
+num_positive_kmers = 43922914 (95.4846%)
+elapsed = 1.227 sec / 0.02045 min / 26.6739 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "46000000", "num_positive_kmers": "43922914", "num_negative_kmers": "2037078", "num_invalid_kmers": "40008", "num_searches": "4007526", "num_extensions": "39915388", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "758197", "elapsed_millisec": "1227"}
+--- hprc_k63.stream.txt
+num_kmers = 14000000
+num_positive_kmers = 12901784 (92.1556%)
+elapsed = 0.584 sec / 0.00973333 min / 41.7143 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/hprc.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "14000000", "num_positive_kmers": "12901784", "num_negative_kmers": "1065034", "num_invalid_kmers": "33182", "num_searches": "1303428", "num_extensions": "11598356", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "426542", "elapsed_millisec": "584"}
+--- human_k31.stream.txt
+num_kmers = 46000000
+num_positive_kmers = 42525651 (92.4471%)
+elapsed = 1.008 sec / 0.0168 min / 21.913 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "46000000", "num_positive_kmers": "42525651", "num_negative_kmers": "3434341", "num_invalid_kmers": "40008", "num_searches": "2956270", "num_extensions": "39569381", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "1118573", "elapsed_millisec": "1008"}
+--- human_k63.stream.txt
+num_kmers = 14000000
+num_positive_kmers = 12069763 (86.2126%)
+elapsed = 0.541 sec / 0.00901667 min / 38.6429 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/human.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR5833294.fastq.gz", "num_kmers": "14000000", "num_positive_kmers": "12069763", "num_negative_kmers": "1897055", "num_invalid_kmers": "33182", "num_searches": "993311", "num_extensions": "11076452", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "804322", "elapsed_millisec": "541"}
+--- kestrel_k31.stream.txt
+num_kmers = 95000000
+num_positive_kmers = 71849418 (75.631%)
+elapsed = 1.351 sec / 0.0225167 min / 14.2211 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR11449743_1.fastq.gz", "num_kmers": "95000000", "num_positive_kmers": "71849418", "num_negative_kmers": "23149015", "num_invalid_kmers": "1567", "num_searches": "1713963", "num_extensions": "70135455", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "5227652", "elapsed_millisec": "1351"}
+--- kestrel_k63.stream.txt
+num_kmers = 63000000
+num_positive_kmers = 40135927 (63.7078%)
+elapsed = 1.372 sec / 0.0228667 min / 21.7778 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/kestrel.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR11449743_1.fastq.gz", "num_kmers": "63000000", "num_positive_kmers": "40135927", "num_negative_kmers": "22862506", "num_invalid_kmers": "1567", "num_searches": "877416", "num_extensions": "39258511", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "8526431", "elapsed_millisec": "1372"}
+--- ncbi-virus_k31.stream.txt
+num_kmers = 14092875
+num_positive_kmers = 13983775 (99.2258%)
+elapsed = 0.142 sec / 0.00236667 min / 10.076 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/ncbi-queries.fastq.gz", "num_kmers": "14092875", "num_positive_kmers": "13983775", "num_negative_kmers": "108161", "num_invalid_kmers": "939", "num_searches": "590894", "num_extensions": "13392881", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "137078", "elapsed_millisec": "142"}
+--- ncbi-virus_k63.stream.txt
+num_kmers = 10330949
+num_positive_kmers = 10230224 (99.025%)
+elapsed = 0.111 sec / 0.00185 min / 10.7444 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/ncbi-queries.fastq.gz", "num_kmers": "10330949", "num_positive_kmers": "10230224", "num_negative_kmers": "99451", "num_invalid_kmers": "1274", "num_searches": "279697", "num_extensions": "9950527", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "95009", "elapsed_millisec": "111"}
+--- se_k31.stream.txt
+num_kmers = 101179303
+num_positive_kmers = 97956253 (96.8145%)
+elapsed = 8.27 sec / 0.137833 min / 81.7361 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k31.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR27871075_1.fastq.gz", "num_kmers": "101179303", "num_positive_kmers": "97956253", "num_negative_kmers": "3221503", "num_invalid_kmers": "1547", "num_searches": "28032443", "num_extensions": "69923810", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "16938698", "elapsed_millisec": "8270"}
+--- se_k63.stream.txt
+num_kmers = 69362324
+num_positive_kmers = 64943901 (93.6299%)
+elapsed = 11.857 sec / 0.197617 min / 170.943 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/se.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/SRR27871075_1.fastq.gz", "num_kmers": "69362324", "num_positive_kmers": "64943901", "num_negative_kmers": "4416720", "num_invalid_kmers": "1703", "num_searches": "16794478", "num_extensions": "48149423", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "8540848", "elapsed_millisec": "11857"}
+--- cod_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 469744981 (16.9493%), steps = 4999680
+  walk: start (MPHF group) = 184402537 (6.65358%), steps = 285080
+  walk: codeword prefetch = 119107122 (4.29761%), steps = 5000000
+  walk: codeword = 162724741 (5.87141%), steps = 5000000
+  walk: bucket decode = 63004728 (2.27333%), steps = 545170
+  walk: verify = 444048908 (16.0221%), steps = 5000000
+  walk: endpoints hint = 124302352 (4.48506%), steps = 4999995
+  walk: locate = 258519089 (9.32785%), steps = 5000000
+  heavy walk stages = 20424536 (0.736955%), steps = 197780
+  sweep overhead = 925197551 (33.3828%), steps = 0
+  total accounted cycles = 2771476545
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 521865316 (30.7038%), steps = 4999680
+  walk: start (MPHF group) = 164601598 (9.68429%), steps = 238510
+  walk: codeword prefetch = 114165894 (6.71692%), steps = 5000000
+  walk: codeword = 150680034 (8.86522%), steps = 5000000
+  walk: bucket decode = 13941057 (0.820218%), steps = 187475
+  walk: verify = 147010746 (8.64933%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 143817 (0.00846143%), steps = 1090
+  sweep overhead = 587268595 (34.5518%), steps = 0
+  total accounted cycles = 1699677057
+--- cod_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 26089140 (0.501169%), steps = 1000000
+  front end (validity + pack) = 245028491 (4.70696%), steps = 2440
+  scan: other = 820791576 (15.7673%), steps = 6179636
+  extend (word LCP) = 152722939 (2.93379%), steps = 5478973
+  walk: start (MPHF group) = 109859166 (2.11038%), steps = 271971
+  walk: codeword other = 294084672 (5.64932%), steps = 9042230
+  walk: bucket decode = 89582104 (1.72086%), steps = 1157868
+  walk: verify = 337424982 (6.48188%), steps = 4964560
+  walk: endpoints hint = 47142004 (0.905591%), steps = 2142501
+  walk: locate = 108948282 (2.09288%), steps = 2142501
+  sweep overhead = 1655395200 (31.7999%), steps = 0
+  scan: iterator sync + hash = 624314351 (11.993%), steps = 18084345
+  scan: memo resolve = 511749168 (9.83063%), steps = 13119785
+  walk: codeword access = 96346699 (1.85081%), steps = 4521115
+  heavy walk stages = 86183107 (1.65556%), steps = 1920291
+  total accounted cycles = 5205661881
+--- cod_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 903468121 (25.3845%), steps = 4999680
+  walk: start (MPHF group) = 145700650 (4.09371%), steps = 276950
+  walk: codeword prefetch = 118745338 (3.33636%), steps = 5000000
+  walk: codeword = 170644861 (4.79456%), steps = 5000000
+  walk: bucket decode = 86478621 (2.42977%), steps = 673120
+  walk: verify = 746402638 (20.9715%), steps = 5000000
+  walk: endpoints hint = 126232538 (3.54672%), steps = 4999990
+  walk: locate = 260703985 (7.32493%), steps = 5000000
+  heavy walk stages = 53286444 (1.49718%), steps = 561090
+  sweep overhead = 947468358 (26.6208%), steps = 0
+  total accounted cycles = 3559131554
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 960680502 (46.5574%), steps = 4999680
+  walk: start (MPHF group) = 91543103 (4.43645%), steps = 227660
+  walk: codeword prefetch = 112023159 (5.42897%), steps = 5000000
+  walk: codeword = 142240033 (6.89337%), steps = 5000000
+  walk: bucket decode = 16917091 (0.819852%), steps = 214395
+  walk: verify = 158720055 (7.69204%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 344639 (0.0167022%), steps = 3110
+  sweep overhead = 580964090 (28.1552%), steps = 0
+  total accounted cycles = 2063432672
+--- cod_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 25486416 (0.507023%), steps = 1000000
+  front end (validity + pack) = 251746867 (5.00821%), steps = 1465
+  scan: other = 787596880 (15.6683%), steps = 2961360
+  extend (word LCP) = 66185916 (1.31669%), steps = 2378361
+  walk: start (MPHF group) = 40390105 (0.803514%), steps = 113537
+  walk: codeword other = 126995403 (2.52643%), steps = 3873388
+  walk: bucket decode = 23985401 (0.477162%), steps = 279867
+  walk: verify = 211529473 (4.20813%), steps = 2350066
+  walk: endpoints hint = 19960368 (0.397088%), steps = 904257
+  walk: locate = 42305529 (0.841619%), steps = 904257
+  sweep overhead = 819372783 (16.3005%), steps = 0
+  scan: iterator sync + hash = 1359480446 (27.0453%), steps = 16229299
+  scan: memo resolve = 1136186332 (22.6031%), steps = 13879233
+  walk: codeword access = 41233054 (0.820284%), steps = 1936694
+  heavy walk stages = 74228112 (1.47668%), steps = 1531883
+  total accounted cycles = 5026683085
+--- hprc_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 481135929 (13.813%), steps = 4999680
+  walk: start (MPHF group) = 210242749 (6.03591%), steps = 292585
+  walk: codeword prefetch = 129205805 (3.7094%), steps = 5000000
+  walk: codeword = 234932742 (6.74474%), steps = 5000000
+  walk: bucket decode = 147743651 (4.24161%), steps = 1523240
+  walk: verify = 669296050 (19.215%), steps = 5000000
+  walk: endpoints hint = 138814888 (3.98527%), steps = 5000000
+  walk: locate = 411599250 (11.8167%), steps = 5000000
+  heavy walk stages = 50948687 (1.4627%), steps = 512555
+  sweep overhead = 1009280443 (28.9757%), steps = 0
+  total accounted cycles = 3483200194
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 547202411 (28.8333%), steps = 4999680
+  walk: start (MPHF group) = 220344547 (11.6104%), steps = 281440
+  walk: codeword prefetch = 119960810 (6.321%), steps = 5000000
+  walk: codeword = 168804618 (8.89468%), steps = 5000000
+  walk: bucket decode = 44536476 (2.34672%), steps = 735185
+  walk: verify = 166041827 (8.74911%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 375555 (0.0197888%), steps = 3920
+  sweep overhead = 630548223 (33.225%), steps = 0
+  total accounted cycles = 1897814467
+--- hprc_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 23465622 (0.461007%), steps = 1000000
+  front end (validity + pack) = 171436602 (3.36806%), steps = 1403
+  scan: other = 337767104 (6.6358%), steps = 4510776
+  extend (word LCP) = 231602359 (4.55008%), steps = 5857148
+  walk: start (MPHF group) = 108555073 (2.13268%), steps = 169115
+  walk: codeword other = 200984436 (3.94855%), steps = 4881756
+  walk: bucket decode = 100071652 (1.96601%), steps = 862970
+  walk: verify = 563350881 (11.0676%), steps = 4093047
+  walk: endpoints hint = 88971568 (1.74794%), steps = 3645910
+  walk: locate = 350610338 (6.88812%), steps = 3645910
+  sweep overhead = 1960610110 (38.5183%), steps = 0
+  scan: iterator sync + hash = 386925259 (7.60156%), steps = 6044604
+  scan: memo resolve = 0 (0%), steps = 1951557
+  walk: codeword access = 54662532 (1.0739%), steps = 2440878
+  heavy walk stages = 511062579 (10.0404%), steps = 6755468
+  total accounted cycles = 5090076115
+--- hprc_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 956015639 (19.4765%), steps = 4999680
+  walk: start (MPHF group) = 208988963 (4.25764%), steps = 294540
+  walk: codeword prefetch = 141080294 (2.87417%), steps = 5000000
+  walk: codeword = 276709549 (5.63729%), steps = 5000000
+  walk: bucket decode = 247771088 (5.04774%), steps = 2448745
+  walk: verify = 1243132475 (25.3258%), steps = 5000000
+  walk: endpoints hint = 157364959 (3.20593%), steps = 5000000
+  walk: locate = 430040783 (8.76104%), steps = 5000000
+  heavy walk stages = 148004291 (3.01523%), steps = 1425845
+  sweep overhead = 1099450330 (22.3986%), steps = 0
+  total accounted cycles = 4908558371
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 1043258703 (41.6824%), steps = 4999680
+  walk: start (MPHF group) = 209949979 (8.38835%), steps = 293065
+  walk: codeword prefetch = 120489812 (4.81406%), steps = 5000000
+  walk: codeword = 194116580 (7.75575%), steps = 5000000
+  walk: bucket decode = 93529877 (3.7369%), steps = 1437400
+  walk: verify = 194511799 (7.77154%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 899126 (0.0359237%), steps = 9160
+  sweep overhead = 646118782 (25.8151%), steps = 0
+  total accounted cycles = 2502874658
+--- hprc_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 22860227 (1.0332%), steps = 1000000
+  front end (validity + pack) = 178768002 (8.07965%), steps = 428
+  scan: other = 131110806 (5.92572%), steps = 1554348
+  extend (word LCP) = 87215850 (3.94183%), steps = 2255401
+  walk: start (MPHF group) = 46247967 (2.09024%), steps = 69836
+  walk: codeword other = 91928848 (4.15484%), steps = 2244656
+  walk: bucket decode = 44174744 (1.99653%), steps = 508476
+  walk: verify = 254271931 (11.4921%), steps = 1385429
+  walk: endpoints hint = 30611015 (1.3835%), steps = 1215398
+  walk: locate = 100519499 (4.54311%), steps = 1215398
+  sweep overhead = 483799849 (21.8659%), steps = 0
+  scan: iterator sync + hash = 572013847 (25.8529%), steps = 2368462
+  scan: memo resolve = 43897058 (1.98398%), steps = 983033
+  walk: codeword access = 25106322 (1.13471%), steps = 1122328
+  heavy walk stages = 100046437 (4.52172%), steps = 1058928
+  total accounted cycles = 2212572402
+--- human_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 459276069 (15.6758%), steps = 4999680
+  walk: start (MPHF group) = 209821664 (7.16154%), steps = 279200
+  walk: codeword prefetch = 126355354 (4.3127%), steps = 5000000
+  walk: codeword = 177566410 (6.06062%), steps = 5000000
+  walk: bucket decode = 54575568 (1.86275%), steps = 523630
+  walk: verify = 520254420 (17.7571%), steps = 5000000
+  walk: endpoints hint = 138104195 (4.71371%), steps = 5000000
+  walk: locate = 271758113 (9.27553%), steps = 5000000
+  heavy walk stages = 28013546 (0.956146%), steps = 295610
+  sweep overhead = 944115302 (32.2241%), steps = 0
+  total accounted cycles = 2929840641
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 535470187 (29.5098%), steps = 4999680
+  walk: start (MPHF group) = 227850470 (12.5569%), steps = 230070
+  walk: codeword prefetch = 119466481 (6.58382%), steps = 5000000
+  walk: codeword = 162108820 (8.93384%), steps = 5000000
+  walk: bucket decode = 9769922 (0.538422%), steps = 163415
+  walk: verify = 148237368 (8.16938%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 240387 (0.0132478%), steps = 2345
+  sweep overhead = 611404077 (33.6946%), steps = 0
+  total accounted cycles = 1814547712
+--- human_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 23378668 (0.55032%), steps = 1000000
+  front end (validity + pack) = 173305412 (4.07951%), steps = 1403
+  scan: other = 336375096 (7.91808%), steps = 3800619
+  extend (word LCP) = 181281297 (4.26726%), steps = 4766717
+  walk: start (MPHF group) = 100664397 (2.36958%), steps = 151933
+  walk: codeword other = 174546196 (4.10872%), steps = 4460556
+  walk: bucket decode = 57567613 (1.35511%), steps = 427179
+  walk: verify = 473371340 (11.1429%), steps = 3357943
+  walk: endpoints hint = 63108712 (1.48554%), steps = 2599736
+  walk: locate = 228457764 (5.37776%), steps = 2599736
+  sweep overhead = 1659382930 (39.0609%), steps = 0
+  scan: iterator sync + hash = 351446488 (8.27285%), steps = 6390611
+  scan: memo resolve = 28910255 (0.680531%), steps = 3032668
+  walk: codeword access = 49710176 (1.17015%), steps = 2230278
+  heavy walk stages = 346686285 (8.16079%), steps = 4680640
+  total accounted cycles = 4248192629
+--- human_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 854238069 (22.8863%), steps = 4999680
+  walk: start (MPHF group) = 199269315 (5.33871%), steps = 269010
+  walk: codeword prefetch = 124278846 (3.32961%), steps = 5000000
+  walk: codeword = 185344148 (4.96563%), steps = 5000000
+  walk: bucket decode = 57450531 (1.53918%), steps = 484230
+  walk: verify = 783831517 (21%), steps = 5000000
+  walk: endpoints hint = 140327702 (3.75958%), steps = 5000000
+  walk: locate = 303091470 (8.12025%), steps = 5000000
+  heavy walk stages = 98295274 (2.63347%), steps = 950360
+  sweep overhead = 986410537 (26.4273%), steps = 0
+  total accounted cycles = 3732537409
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 978419591 (44.7471%), steps = 4999680
+  walk: start (MPHF group) = 187559360 (8.57785%), steps = 238795
+  walk: codeword prefetch = 114824268 (5.25138%), steps = 5000000
+  walk: codeword = 149231831 (6.82498%), steps = 5000000
+  walk: bucket decode = 8727709 (0.399154%), steps = 144235
+  walk: verify = 159631522 (7.3006%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 425965 (0.0194811%), steps = 3940
+  sweep overhead = 587733164 (26.8794%), steps = 0
+  total accounted cycles = 2186553410
+--- human_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 22798332 (1.11746%), steps = 1000000
+  front end (validity + pack) = 178313693 (8.74004%), steps = 428
+  scan: other = 147503483 (7.22988%), steps = 1455715
+  extend (word LCP) = 61690766 (3.02377%), steps = 1858371
+  walk: start (MPHF group) = 42983279 (2.10682%), steps = 67200
+  walk: codeword other = 81394112 (3.98953%), steps = 2216058
+  walk: bucket decode = 12082632 (0.59223%), steps = 90558
+  walk: verify = 200821969 (9.84328%), steps = 1287711
+  walk: endpoints hint = 23264240 (1.1403%), steps = 965074
+  walk: locate = 69684960 (3.41561%), steps = 965074
+  sweep overhead = 402308324 (19.7191%), steps = 0
+  scan: iterator sync + hash = 603194920 (29.5656%), steps = 2890366
+  scan: memo resolve = 96113451 (4.711%), steps = 1602655
+  walk: codeword access = 24401628 (1.19605%), steps = 1108029
+  heavy walk stages = 73637221 (3.60933%), steps = 754249
+  total accounted cycles = 2040193010
+--- kestrel_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 450998592 (17.8095%), steps = 4999680
+  walk: start (MPHF group) = 195230591 (7.70947%), steps = 267390
+  walk: codeword prefetch = 115495934 (4.56083%), steps = 5000000
+  walk: codeword = 138565109 (5.47181%), steps = 5000000
+  walk: bucket decode = 15374987 (0.607144%), steps = 155855
+  walk: verify = 339135384 (13.3921%), steps = 5000000
+  walk: endpoints hint = 118241465 (4.66924%), steps = 5000000
+  walk: locate = 276919594 (10.9353%), steps = 5000000
+  heavy walk stages = 2535372 (0.100119%), steps = 27780
+  sweep overhead = 879849724 (34.7444%), steps = 0
+  total accounted cycles = 2532346752
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 531592040 (31.2929%), steps = 4999680
+  walk: start (MPHF group) = 199273643 (11.7305%), steps = 222415
+  walk: codeword prefetch = 113352926 (6.67268%), steps = 5000000
+  walk: codeword = 137996104 (8.12333%), steps = 5000000
+  walk: bucket decode = 3723344 (0.21918%), steps = 55170
+  walk: verify = 139128258 (8.18998%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 31432 (0.00185029%), steps = 200
+  sweep overhead = 573664592 (33.7696%), steps = 0
+  total accounted cycles = 1698762339
+--- kestrel_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 25522122 (0.313832%), steps = 1000000
+  front end (validity + pack) = 278396827 (3.4233%), steps = 2899
+  scan: other = 1110846701 (13.6595%), steps = 6259207
+  extend (word LCP) = 127169319 (1.56373%), steps = 3929739
+  walk: start (MPHF group) = 232909264 (2.86396%), steps = 469418
+  walk: codeword other = 360149166 (4.42856%), steps = 10536734
+  walk: bucket decode = 42663113 (0.524606%), steps = 419471
+  walk: verify = 389026146 (4.78365%), steps = 5548728
+  walk: endpoints hint = 29250852 (0.359682%), steps = 1274801
+  walk: locate = 87066471 (1.07061%), steps = 1274801
+  sweep overhead = 3711901750 (45.6433%), steps = 0
+  scan: iterator sync + hash = 881135744 (10.8349%), steps = 24862978
+  scan: memo resolve = 631091632 (7.7602%), steps = 19314250
+  walk: codeword access = 116020412 (1.42664%), steps = 5268367
+  heavy walk stages = 109267789 (1.34361%), steps = 1924675
+  total accounted cycles = 8132417308
+--- kestrel_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 806476517 (26.4759%), steps = 4999680
+  walk: start (MPHF group) = 172281160 (5.65584%), steps = 261260
+  walk: codeword prefetch = 114386012 (3.75519%), steps = 5000000
+  walk: codeword = 136696325 (4.48762%), steps = 5000000
+  walk: bucket decode = 9466261 (0.310769%), steps = 75730
+  walk: verify = 424752994 (13.9443%), steps = 5000000
+  walk: endpoints hint = 120546551 (3.95744%), steps = 4999995
+  walk: locate = 340806174 (11.1884%), steps = 5000000
+  heavy walk stages = 2345309 (0.0769944%), steps = 28055
+  sweep overhead = 918319563 (30.1476%), steps = 0
+  total accounted cycles = 3046076866
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 973523344 (47.1988%), steps = 4999680
+  walk: start (MPHF group) = 147160893 (7.13472%), steps = 205710
+  walk: codeword prefetch = 108278747 (5.24962%), steps = 5000000
+  walk: codeword = 133452716 (6.47011%), steps = 5000000
+  walk: bucket decode = 1812020 (0.0878512%), steps = 23375
+  walk: verify = 140435619 (6.80866%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 26460 (0.00128285%), steps = 110
+  sweep overhead = 557912155 (27.0489%), steps = 0
+  total accounted cycles = 2062601954
+--- kestrel_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 25886061 (0.413676%), steps = 1000000
+  front end (validity + pack) = 283312270 (4.52751%), steps = 1920
+  scan: other = 1137083167 (18.1713%), steps = 3143989
+  extend (word LCP) = 70558532 (1.12757%), steps = 2122795
+  walk: start (MPHF group) = 85325181 (1.36355%), steps = 166388
+  walk: codeword other = 156631327 (2.50307%), steps = 4586946
+  walk: bucket decode = 11436519 (0.182763%), steps = 120354
+  walk: verify = 234735073 (3.75122%), steps = 2420081
+  walk: endpoints hint = 16040293 (0.256334%), steps = 691592
+  walk: locate = 60170191 (0.961558%), steps = 691592
+  sweep overhead = 1100925080 (17.5935%), steps = 0
+  scan: iterator sync + hash = 1792085691 (28.6387%), steps = 23739922
+  scan: memo resolve = 1200078171 (19.178%), steps = 21319841
+  walk: codeword access = 49955650 (0.798323%), steps = 2293473
+  heavy walk stages = 33347014 (0.532907%), steps = 469455
+  total accounted cycles = 6257570220
+--- ncbi-virus_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 474276670 (17.5617%), steps = 4999680
+  walk: start (MPHF group) = 172127241 (6.37358%), steps = 305970
+  walk: codeword prefetch = 117360825 (4.34567%), steps = 5000000
+  walk: codeword = 159881805 (5.92015%), steps = 5000000
+  walk: bucket decode = 50945716 (1.88643%), steps = 712950
+  walk: verify = 379483069 (14.0516%), steps = 5000000
+  walk: endpoints hint = 120977403 (4.47959%), steps = 5000000
+  walk: locate = 315925773 (11.6982%), steps = 5000000
+  heavy walk stages = 161441 (0.00597789%), steps = 1090
+  sweep overhead = 909496153 (33.6771%), steps = 0
+  total accounted cycles = 2700636096
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 560781040 (33.0696%), steps = 4999680
+  walk: start (MPHF group) = 141548207 (8.34719%), steps = 230300
+  walk: codeword prefetch = 117118541 (6.90656%), steps = 5000000
+  walk: codeword = 165932024 (9.78512%), steps = 5000000
+  walk: bucket decode = 20845480 (1.22927%), steps = 327835
+  walk: verify = 148164439 (8.73736%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 0 (0%), steps = 0
+  sweep overhead = 541368413 (31.9249%), steps = 0
+  total accounted cycles = 1695758144
+--- ncbi-virus_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 2894222 (0.52549%), steps = 117598
+  front end (validity + pack) = 38925141 (7.06746%), steps = 429
+  scan: other = 36170322 (6.56728%), steps = 608723
+  extend (word LCP) = 38946359 (7.07131%), steps = 1115925
+  walk: start (MPHF group) = 14569656 (2.64534%), steps = 29532
+  walk: codeword other = 32592572 (5.91768%), steps = 970104
+  walk: bucket decode = 28081205 (5.09857%), steps = 390236
+  walk: verify = 50346651 (9.14121%), steps = 485095
+  walk: endpoints hint = 10455021 (1.89827%), steps = 468176
+  walk: locate = 40119493 (7.28431%), steps = 468176
+  sweep overhead = 151432396 (27.4949%), steps = 0
+  scan: iterator sync + hash = 64748635 (11.7561%), steps = 699055
+  scan: memo resolve = 30977643 (5.62447%), steps = 213960
+  walk: codeword access = 10445450 (1.89653%), steps = 485052
+  heavy walk stages = 61242 (0.0111194%), steps = 293
+  total accounted cycles = 550766008
+--- ncbi-virus_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 906020060 (26.7155%), steps = 4999680
+  walk: start (MPHF group) = 103902656 (3.06374%), steps = 302675
+  walk: codeword prefetch = 118824749 (3.50375%), steps = 5000000
+  walk: codeword = 169589773 (5.00064%), steps = 5000000
+  walk: bucket decode = 85346246 (2.51658%), steps = 1041865
+  walk: verify = 569953164 (16.806%), steps = 5000000
+  walk: endpoints hint = 126888023 (3.74151%), steps = 4999995
+  walk: locate = 377047332 (11.1179%), steps = 5000000
+  heavy walk stages = 282281 (0.00832353%), steps = 2895
+  sweep overhead = 933508821 (27.5261%), steps = 0
+  total accounted cycles = 3391363105
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 994099076 (47.6617%), steps = 4999680
+  walk: start (MPHF group) = 86449158 (4.14477%), steps = 222185
+  walk: codeword prefetch = 111278748 (5.33521%), steps = 5000000
+  walk: codeword = 144681351 (6.93669%), steps = 5000000
+  walk: bucket decode = 29056911 (1.39312%), steps = 446340
+  walk: verify = 160933289 (7.71588%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 15065 (0.000722285%), steps = 50
+  sweep overhead = 559227494 (26.8119%), steps = 0
+  total accounted cycles = 2085741092
+--- ncbi-virus_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 2842325 (0.679169%), steps = 117517
+  front end (validity + pack) = 39352939 (9.40332%), steps = 315
+  scan: other = 20291509 (4.84863%), steps = 287788
+  extend (word LCP) = 21507918 (5.13928%), steps = 652028
+  walk: start (MPHF group) = 5961252 (1.42443%), steps = 12216
+  walk: codeword other = 14781199 (3.53194%), steps = 430404
+  walk: bucket decode = 15022002 (3.58948%), steps = 158289
+  walk: verify = 35297044 (8.43417%), steps = 215228
+  walk: endpoints hint = 4699849 (1.12302%), steps = 209203
+  walk: locate = 16741094 (4.00026%), steps = 209203
+  sweep overhead = 67611679 (16.1557%), steps = 0
+  scan: iterator sync + hash = 134963045 (32.2492%), steps = 379148
+  scan: memo resolve = 34800684 (8.31557%), steps = 163920
+  walk: codeword access = 4599032 (1.09893%), steps = 215202
+  heavy walk stages = 28702 (0.0068583%), steps = 211
+  total accounted cycles = 418500273
+--- se_k31.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 479949799 (13.386%), steps = 4999680
+  walk: start (MPHF group) = 199770450 (5.57169%), steps = 298340
+  walk: codeword prefetch = 126389220 (3.52505%), steps = 5000000
+  walk: codeword = 217226674 (6.05855%), steps = 5000000
+  walk: bucket decode = 212078361 (5.91496%), steps = 1713290
+  walk: verify = 785130746 (21.8977%), steps = 5000000
+  walk: endpoints hint = 134821654 (3.76024%), steps = 5000000
+  walk: locate = 408559154 (11.3949%), steps = 5000000
+  heavy walk stages = 19931881 (0.555909%), steps = 193650
+  sweep overhead = 1001598573 (27.935%), steps = 0
+  total accounted cycles = 3585456512
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 547358846 (29.8812%), steps = 4999680
+  walk: start (MPHF group) = 198303978 (10.8257%), steps = 275925
+  walk: codeword prefetch = 116207815 (6.34397%), steps = 5000000
+  walk: codeword = 151324613 (8.26105%), steps = 5000000
+  walk: bucket decode = 48746065 (2.66112%), steps = 676230
+  walk: verify = 156973557 (8.56943%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 239482 (0.0130737%), steps = 1915
+  sweep overhead = 612630508 (33.4445%), steps = 0
+  total accounted cycles = 1831784864
+--- se_k31.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 25665452 (0.07849%), steps = 999998
+  front end (validity + pack) = 305273119 (0.933585%), steps = 3083
+  scan: other = 2131743025 (6.51929%), steps = 28701647
+  extend (word LCP) = 1308583814 (4.00191%), steps = 32127993
+  walk: start (MPHF group) = 534693805 (1.6352%), steps = 847141
+  walk: codeword other = 923348003 (2.82378%), steps = 23869390
+  walk: bucket decode = 1738830884 (5.31769%), steps = 11361441
+  walk: verify = 3487142016 (10.6644%), steps = 12534591
+  walk: endpoints hint = 300236244 (0.918181%), steps = 11934958
+  walk: locate = 1666858658 (5.09758%), steps = 11934958
+  sweep overhead = 8198993403 (25.0741%), steps = 0
+  scan: iterator sync + hash = 2459879791 (7.5228%), steps = 31253946
+  scan: memo resolve = 9149799066 (27.9819%), steps = 18719355
+  walk: codeword access = 260907912 (0.797908%), steps = 11934695
+  heavy walk stages = 207055716 (0.633217%), steps = 2410359
+  total accounted cycles = 32699010908
+--- se_k63.bench.timings.txt
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 936644702 (15.1269%), steps = 4999680
+  walk: start (MPHF group) = 192784406 (3.11348%), steps = 293160
+  walk: codeword prefetch = 134594857 (2.17371%), steps = 5000000
+  walk: codeword = 310235533 (5.01032%), steps = 5000000
+  walk: bucket decode = 306286823 (4.94655%), steps = 2142145
+  walk: verify = 2508531233 (40.5129%), steps = 5000000
+  walk: endpoints hint = 157481798 (2.54334%), steps = 5000000
+  walk: locate = 423205934 (6.83479%), steps = 5000000
+  heavy walk stages = 143778187 (2.32202%), steps = 1700505
+  sweep overhead = 1078390479 (17.4161%), steps = 0
+  total accounted cycles = 6191933952
+==== lookup_query_batched timings (cycles, shares):
+  load (kmer + minimizer) = 1015115511 (43.9799%), steps = 4999680
+  walk: start (MPHF group) = 155892257 (6.75403%), steps = 282200
+  walk: codeword prefetch = 116419917 (5.04389%), steps = 5000000
+  walk: codeword = 168363513 (7.29435%), steps = 5000000
+  walk: bucket decode = 58732908 (2.5446%), steps = 916210
+  walk: verify = 179331197 (7.76952%), steps = 5000000
+  walk: endpoints hint = 0 (0%), steps = 0
+  walk: locate = 0 (0%), steps = 0
+  heavy walk stages = 2038767 (0.0883296%), steps = 25865
+  sweep overhead = 612242027 (26.5254%), steps = 0
+  total accounted cycles = 2308136097
+--- se_k63.stream.timings.txt
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 31285555 (0.0758686%), steps = 981504
+  front end (validity + pack) = 306447478 (0.743147%), steps = 2115
+  scan: other = 1853290423 (4.4943%), steps = 17721584
+  extend (word LCP) = 831748234 (2.01702%), steps = 19959630
+  walk: start (MPHF group) = 177710764 (0.430955%), steps = 272490
+  walk: codeword other = 382600536 (0.927821%), steps = 8068560
+  walk: bucket decode = 747869451 (1.81361%), steps = 2854761
+  walk: verify = 7563993996 (18.343%), steps = 10639608
+  walk: endpoints hint = 256568846 (0.622189%), steps = 9828820
+  walk: locate = 1951024732 (4.73131%), steps = 9828820
+  sweep overhead = 5501318870 (13.3409%), steps = 0
+  scan: iterator sync + hash = 5025325534 (12.1866%), steps = 21211198
+  scan: memo resolve = 15172661343 (36.7943%), steps = 10571590
+  walk: codeword access = 90921276 (0.220487%), steps = 4034280
+  heavy walk stages = 1343712240 (3.25855%), steps = 23156466
+  total accounted cycles = 41236479278

@@ -1,0 +1,34 @@
+./sshash query -i /mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash -q /mnt/hd2/pibiri/DNA/queries/ncbi-queries.fastq.gz --in-memory --max-reads 1000000 --batched --hugepages 
+huge pages: 195035136 bytes collapsed synchronously, 0 bytes advised for background collapse
+2026-12-18 13:41:41: loading query file '/mnt/hd2/pibiri/DNA/queries/ncbi-queries.fastq.gz' in memory...
+loaded 117672 sequences (17621816 characters); timing the queries alone
+2026-12-18 13:41:41: performing queries from memory...
+==== streaming_query_batched timings (cycles, shares):
+  enqueue (arena copy) = 2842325 (0.679169%), steps = 117517
+  front end (validity + pack) = 39352939 (9.40332%), steps = 315
+  scan: other = 20291509 (4.84863%), steps = 287788
+  extend (word LCP) = 21507918 (5.13928%), steps = 652028
+  walk: start (MPHF group) = 5961252 (1.42443%), steps = 12216
+  walk: codeword other = 14781199 (3.53194%), steps = 430404
+  walk: bucket decode = 15022002 (3.58948%), steps = 158289
+  walk: verify = 35297044 (8.43417%), steps = 215228
+  walk: endpoints hint = 4699849 (1.12302%), steps = 209203
+  walk: locate = 16741094 (4.00026%), steps = 209203
+  sweep overhead = 67611679 (16.1557%), steps = 0
+  scan: iterator sync + hash = 134963045 (32.2492%), steps = 379148
+  scan: memo resolve = 34800684 (8.31557%), steps = 163920
+  walk: codeword access = 4599032 (1.09893%), steps = 215202
+  heavy walk stages = 28702 (0.0068583%), steps = 211
+  total accounted cycles = 418500273
+2026-12-18 13:41:41: DONE
+==== query report:
+num_kmers = 10330949
+num_positive_kmers = 10230224 (99.025%)
+num_negative_kmers = 99451 (0.962651%)
+num_invalid_kmers = 1274 (0.0123319%)
+num_searches = 279697/10230224 (2.73403%)
+num_extensions = 9950527/10230224 (97.266%)
+num_skipped_singleton_lookups = 0
+num_bucket_cache_hits = 95009
+elapsed = 0.132 sec / 0.0022 min / 12.7771 ns/kmer
+{"index_filename": "/mnt/hd2/pibiri/DNA/sshash-indexes-phastr/ncbi-virus.k63.sshash", "query_filename": "/mnt/hd2/pibiri/DNA/queries/ncbi-queries.fastq.gz", "num_kmers": "10330949", "num_positive_kmers": "10230224", "num_negative_kmers": "99451", "num_invalid_kmers": "1274", "num_searches": "279697", "num_extensions": "9950527", "num_skipped_singleton_lookups": "0", "num_bucket_cache_hits": "95009", "elapsed_millisec": "132"}
